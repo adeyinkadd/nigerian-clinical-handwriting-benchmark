@@ -86,4 +86,4 @@ If you use this benchmark, please cite the paper (see `CITATION.cff`).
 
 ## Contributors
 
-Built by the AMR team through the Internal Medicine Interest Group of Nigeria (IMGN), with benchmarking in collaboration with the MedVi team.
+Built by the AMR team through the Internal Medicine Interest Group of Nigeria (IMGN), with benchmarking in collaboration with the ML collective Africa Medical Imaging Focus group.
