@@ -1,6 +1,6 @@
 # AMR: Nigerian Handwritten Clinical Records Benchmark
 
-An open benchmark for evaluating how accurately current AI vision-language models recognise **Nigerian handwritten clinical records** (ward round notes, vitals charts, discharge summaries). Built on the **AMR (African Medical Records)** corpus: 65 paired handwritten/typed records, real handwriting, fictional patients, openly licensed.
+An open benchmark for evaluating how accurately current AI vision-language models recognise **Nigerian handwritten clinical records** (ward round notes, vitals charts, discharge summaries). Built o[...]
 
 This repository contains the evaluation code, configuration, and results that accompany the paper. Everything is designed so anyone can reproduce every number we report.
 
@@ -72,7 +72,37 @@ Every run uses the fixed settings in `config/` — the same prompt, the same nor
 
 ## The corpus
 
-The AMR corpus is hosted separately on Hugging Face (CC-BY 4.0). Each record is a **real** handwritten clinical document by a Nigerian medical student, intern, or doctor, describing a **fictional** patient (so it can be released openly with no privacy concern), paired with a typed transcription authored by the same writer (ground truth). This repo pulls the corpus from Hugging Face; it is not committed here directly.
+The AMR corpus is hosted on Hugging Face (CC-BY 4.0). Each record is a **real** handwritten clinical document by a Nigerian medical student, intern, or doctor, describing a **fictional** clinical scenario.
+
+Hugging Face dataset:
+
+- https://huggingface.co/datasets/Nigeria-Health-data-OCR-pipeline/African-Medical-Records
+
+To load the dataset in Python using the datasets library:
+
+```python
+# install if needed: pip install datasets
+from datasets import load_dataset
+
+# dataset id on Hugging Face
+ds = load_dataset("Nigeria-Health-data-OCR-pipeline/African-Medical-Records")
+print(ds)
+```
+
+Or using the huggingface_hub to snapshot-download the dataset files:
+
+```python
+# install if needed: pip install huggingface-hub
+from huggingface_hub import snapshot_download
+
+# dataset repo id
+repo_id = "Nigeria-Health-data-OCR-pipeline/African-Medical-Records"
+# downloads files into ./data by default (or specify local_dir)
+path = snapshot_download(repo_id=repo_id, repo_type='dataset', local_dir='data')
+print("Downloaded dataset to:", path)
+```
+
+If you want a small quick test without downloading the full dataset, consider adding a `data/sample/` folder with a few records (kept small) for CI and smoke tests.
 
 ---
 
