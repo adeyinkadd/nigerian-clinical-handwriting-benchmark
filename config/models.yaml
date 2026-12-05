@@ -1,0 +1,28 @@
+# Model list with the exact version string sent to each provider.
+# The frontier group runs in notebook 01, the open-source group in notebook 02.
+# Models in the reported results: claude_opus, claude_sonnet, gpt5, gpt4o, qwen3_vl, olmocr, paddleocr_vl.
+
+frontier:
+  claude_opus:
+    provider: anthropic
+    version: claude-opus-4-8
+  claude_sonnet:
+    provider: anthropic
+    version: claude-sonnet-5
+  gpt5:
+    provider: openai
+    version: gpt-5.4
+  gpt4o:
+    provider: openai
+    version: gpt-4o-2024-11-20   # legacy baseline, kept for cross-study comparability
+
+opensource:
+  qwen3_vl:
+    provider: local
+    version: Qwen/Qwen3-VL-2B-Instruct
+  paddleocr_vl:
+    provider: local
+    version: PaddlePaddle/PaddleOCR-VL
+  olmocr:
+    provider: local
+    version: allenai/olmOCR-7B-0225-preview
