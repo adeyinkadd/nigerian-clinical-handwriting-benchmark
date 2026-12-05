@@ -1,0 +1,5 @@
+tier,n_records,median_cer,mean_cer
+Clearly legible,11,0.335,0.506
+Mostly legible,29,0.185,0.497
+Mostly illegible,15,0.343,0.674
+Illegible,5,0.257,0.419

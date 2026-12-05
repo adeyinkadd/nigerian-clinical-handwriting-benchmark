@@ -1,0 +1,3 @@
+group,models,records,median_cer,mean_cer,paired_wilcoxon_p
+Frontier,4,60,0.164,0.199,1.3e-10
+Open-source,3,60,0.385,0.987,1.3e-10
