@@ -1,0 +1,40 @@
+# Model list with the exact version string sent to each provider.
+# "group" decides which notebook runs the model.
+#
+# NOTE for the paper: two Gemini Flash strings appear in the original notebooks
+# ("gemini-3-flash" and "gemini-3-flash-preview"). Confirm which one produced the
+# final outputs and delete the other before reporting results.
+
+frontier:
+  claude_opus:
+    provider: anthropic
+    version: claude-opus-4-8
+  claude_sonnet:
+    provider: anthropic
+    version: claude-sonnet-5
+  gpt5:
+    provider: openai
+    version: gpt-5.4
+  gpt4o:
+    provider: openai
+    version: gpt-4o-2024-11-20   # legacy baseline, kept for cross-study comparability
+  gemini_pro:
+    provider: google
+    version: gemini-3.1-pro-preview
+  gemini_flash:
+    provider: google
+    version: gemini-3-flash-preview
+
+opensource:
+  qwen3_vl:
+    provider: local
+    version: Qwen/Qwen3-VL-2B-Instruct
+  internvl3:
+    provider: local
+    version: OpenGVLab/InternVL3-2B
+  paddleocr_vl:
+    provider: local
+    version: PaddlePaddle/PaddleOCR-VL
+  olmocr:
+    provider: local
+    version: allenai/olmOCR-7B-0225-preview

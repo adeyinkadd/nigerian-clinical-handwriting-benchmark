@@ -18,10 +18,13 @@ amr-benchmark/
 │
 ├── src/
 │   ├── __init__.py
-│   ├── inference.py           # image -> model -> raw text output
+│   ├── corpus.py              # download the Hugging Face corpus, pair pages with truth
+│   ├── inference.py           # image -> model -> raw text output (resumable JSONL)
 │   ├── providers.py           # per-provider API wrappers (OpenAI/Google/Anthropic/local)
-│   ├── evaluate.py            # CER/WER via jiwer, whole-doc + per content span
-│   ├── normalize.py           # shared text normalisation rules
+│   ├── evaluate.py            # CER/WER via jiwer, coverage, results table
+│   ├── normalize.py           # shared text normalisation rules (raw and minimal)
+│   ├── truth_prep.py          # ground-truth extraction, cleaning and audit helpers
+│   ├── tiling.py              # experimental: band-split tall pages and stitch
 │   ├── stratify.py            # apply legibility tier + content-type tags
 │   └── stats.py               # medians, bootstrap CIs, significance tests
 │

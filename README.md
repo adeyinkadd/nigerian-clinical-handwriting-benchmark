@@ -35,8 +35,8 @@ See `STRUCTURE.md` for the full annotated tree.
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/<your-org>/amr-benchmark.git
-   cd amr-benchmark
+   git clone https://github.com/adeyinkadd/nigerian-clinical-handwriting-benchmark.git
+   cd nigerian-clinical-handwriting-benchmark
    ```
 2. **Install dependencies**
    ```bash
@@ -62,9 +62,9 @@ See `STRUCTURE.md` for the full annotated tree.
 | 0 | `00_setup_check.ipynb` | Verify API access + one-record smoke test |
 | 1 | `01_run_frontier.ipynb` | Run the proprietary models |
 | 2 | `02_run_opensource.ipynb` | Run the open-source models |
-| 3 | `03_merge_and_stratify.ipynb` | Merge results, apply legibility + content tags |
-| 4 | `04_stats_and_tables.ipynb` | Statistical tests, results tables, hypothesis verdicts |
-| 5 | `05_figures.ipynb` | Charts for the paper and poster |
+| 3 | `03_merge_and_stratify.ipynb` | Merge and score results (legibility and content tags to be joined once audit files are added) |
+| 4 | `04_stats_and_tables.ipynb` | Statistical tests, results tables, hypothesis verdicts (not yet added) |
+| 5 | `05_figures.ipynb` | Charts for the paper and poster (not yet added) |
 
 Every run uses the fixed settings in `config/` — the same prompt, the same normalisation, the same run count — so results are comparable across models and machines.
 
