@@ -17,14 +17,14 @@ This repository contains the evaluation code, configuration, and results that ac
 ## Repository structure
 
 ```
-amr-benchmark/
+nigerian-clinical-handwriting-benchmark/
 ├── config/          # shared settings, the exact prompt, model list
-├── src/             # reusable code (inference, evaluation, stats)
+├── src/             # reusable code (corpus, inference, providers, evaluation, normalisation)
 ├── notebooks/       # numbered notebooks that run the pipeline, in order
-├── data/            # samples, legibility audit output, content tags
-├── results/         # raw outputs -> merged -> final tables & figures
-├── paper/           # paper draft and references
-└── poster/          # poster content and assets
+├── scripts/         # dataset download and evaluation scripts
+├── data/            # annotated ground truth (content-type tags)
+├── results/         # tables and figures
+└── docs/            # results summary
 ```
 
 See `STRUCTURE.md` for the full annotated tree.
@@ -51,20 +51,19 @@ See `STRUCTURE.md` for the full annotated tree.
    ```bash
    jupyter notebook notebooks/00_setup_check.ipynb
    ```
-5. **Run the evaluation** — open the run notebooks in order (01, 02), then merge (03), then produce tables and figures (04, 05).
+5. **Run the evaluation** — open the run notebooks in order (01, 02), then merge and score (03), then regenerate the tables and figures with `python scripts/evaluation/rq3_scoring_and_figures.py`.
 
 ---
 
 ## How to reproduce our results
 
-| Step | Notebook | What it does |
+| Step | Notebook or script | What it does |
 |------|----------|--------------|
 | 0 | `00_setup_check.ipynb` | Verify API access + one-record smoke test |
 | 1 | `01_run_frontier.ipynb` | Run the proprietary models |
 | 2 | `02_run_opensource.ipynb` | Run the open-source models |
-| 3 | `03_merge_and_stratify.ipynb` | Merge and score results (legibility and content tags to be joined once audit files are added) |
-| 4 | `04_stats_and_tables.ipynb` | Statistical tests, results tables, hypothesis verdicts (not yet added) |
-| 5 | `05_figures.ipynb` | Charts for the paper and poster (not yet added) |
+| 3 | `03_merge_and_stratify.ipynb` | Merge and score results |
+| 4 | `scripts/evaluation/rq3_scoring_and_figures.py` | Results tables and figures |
 
 Every run uses the fixed settings in `config/` — the same prompt, the same normalisation, the same run count — so results are comparable across models and machines.
 
@@ -120,4 +119,4 @@ Built by the AMR team through the Internal Medicine Interest Group of Nigeria (I
 
 ## Results
 
-Corrected tables and charts are in `results/` and summarised in [docs/RESULTS.md](docs/RESULTS.md). Regenerate them with `python scripts/evaluation/rq3_rescore_and_figures.py`.
+Tables and charts are in `results/` and summarised in [docs/RESULTS.md](docs/RESULTS.md). Regenerate them with `python scripts/evaluation/rq3_scoring_and_figures.py`.

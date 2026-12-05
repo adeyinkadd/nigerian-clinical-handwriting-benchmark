@@ -165,10 +165,8 @@ def auto_tag_text(text):
 
     review_items = []
 
-    # Drug candidates: any capitalized word sitting right before a dose
-    # unit, regardless of whether it's in DRUG_LIST. This is the fix
-    # for the v1 silent-miss problem — unrecognized drugs now surface
-    # here instead of vanishing with no trace.
+    # Drug candidates: any capitalized word right before a dose unit that is
+    # not in DRUG_LIST is listed for review.
     for m in DRUG_CANDIDATE_BY_DOSE_RE.finditer(text):
         if not is_covered(m.start(1), m.end(1)):
             in_dict = m.group(1).lower() in [d.lower() for d in DRUG_LIST]

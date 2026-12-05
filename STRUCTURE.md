@@ -1,11 +1,10 @@
-# Repository Structure (annotated)
+# Repository Structure
 
 ```
-amr-benchmark/
-│
-├── README.md                  # what this is, how to reproduce every number
+nigerian-clinical-handwriting-benchmark/
+├── README.md                  # what this is, how to reproduce the results
 ├── STRUCTURE.md               # this file
-├── requirements.txt           # pinned dependencies
+├── requirements.txt           # dependencies
 ├── LICENSE                    # MIT for the code
 ├── CITATION.cff               # how to cite this work
 ├── .gitignore                 # keeps keys, caches, large files out of git
@@ -13,47 +12,39 @@ amr-benchmark/
 │
 ├── config/
 │   ├── config.py              # run settings: temperature, seed, runs, record count
-│   ├── prompt.txt             # THE exact shared prompt — single source of truth
+│   ├── prompt.txt             # the exact shared prompt
 │   └── models.yaml            # model list + exact version strings per provider
 │
 ├── src/
-│   ├── __init__.py
 │   ├── corpus.py              # download the Hugging Face corpus, pair pages with truth
 │   ├── inference.py           # image -> model -> raw text output (resumable JSONL)
 │   ├── providers.py           # per-provider API wrappers (OpenAI/Google/Anthropic/local)
 │   ├── evaluate.py            # CER/WER via jiwer, coverage, results table
 │   ├── normalize.py           # shared text normalisation rules (raw and minimal)
 │   ├── truth_prep.py          # ground-truth extraction, cleaning and audit helpers
-│   ├── tiling.py              # experimental: band-split tall pages and stitch
-│   ├── stratify.py            # apply legibility tier + content-type tags
-│   └── stats.py               # medians, bootstrap CIs, significance tests
+│   └── tiling.py              # band-split tall pages and stitch
 │
 ├── notebooks/
 │   ├── 00_setup_check.ipynb           # access check + one-record smoke test
-│   ├── 01_run_frontier.ipynb          # Member 1: proprietary models
-│   ├── 02_run_opensource.ipynb        # Member 2: open-source models
-│   ├── 03_merge_and_stratify.ipynb    # Member 4: merge + apply tags
-│   ├── 04_stats_and_tables.ipynb      # Member 4: stats + results tables
-│   └── 05_figures.ipynb               # Member 3: charts
+│   ├── 01_run_frontier.ipynb          # proprietary models
+│   ├── 02_run_opensource.ipynb        # open-source models
+│   └── 03_merge_and_stratify.ipynb    # merge + score
+│
+├── scripts/
+│   ├── get_dataset.py                 # download the Hugging Face dataset snapshot
+│   └── evaluation/
+│       ├── run_evaluation.py              # document-level CER/WER scoring
+│       ├── auto_tag_ground_truth.py       # first-pass content-type tagging
+│       ├── rq3_span_alignment.py          # align tagged spans to model output
+│       └── rq3_scoring_and_figures.py     # span scoring, tests, summary table, figures
 │
 ├── data/
-│   ├── README.md              # points to the Hugging Face corpus, explains structure
-│   ├── samples/               # a few example records for smoke-testing
-│   ├── legibility_audit/      # audit output: per-record tiers, Fleiss' Kappa
-│   └── content_tags/          # structured-vs-narrative span tags
+│   └── annotated_ground_truth/        # ground truth with DATE / DRUG_NAME / DOSE / VITALS_VALUE tags
 │
 ├── results/
-│   ├── raw/                   # per-model raw outputs (one file per member)
-│   ├── merged/                # the single combined results table
-│   ├── tables/                # final results tables for the paper
-│   └── figures/               # exported charts
+│   ├── tables/                # per-record scores, span scores, summary and test tables
+│   └── figures/               # charts
 │
-├── paper/
-│   ├── draft.md               # working paper draft
-│   ├── refs.bib               # BibTeX references (verified only)
-│   └── figures/               # paper-ready figures
-│
-└── poster/
-    ├── poster_draft.md        # poster content
-    └── assets/                # poster images and panels
+└── docs/
+    └── RESULTS.md             # results summary
 ```

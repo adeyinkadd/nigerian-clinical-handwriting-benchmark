@@ -1,25 +1,25 @@
 #!/usr/bin/env python3
 """
-Corrected RQ1 summary, RQ3 re-scoring and the two result figures.
+RQ1 summary, RQ3 span scoring and the two result figures.
 
 Inputs  (results/tables/):
     results_ALL_COMBINED.csv         per record x model x run CER/WER (raw and normalised)
     merged_final_document_level.csv  model outputs (record_id, model, run, output)
-    rq3_span_results_2.0.csv         spans scored by rq3_content_type_pipeline_2.0.py
+    rq3_span_alignment.csv           spans aligned by rq3_span_alignment.py
 Outputs (results/tables/, results/figures/):
-    results_summary_corrected.csv, rq3_span_results_rescored.csv,
-    rq3_test_results_corrected.csv, group_comparison_cer.png, rq3_drug_vs_narrative.png
+    results_summary.csv, rq3_span_results.csv, rq3_test_results.csv,
+    group_comparison_cer.png, rq3_drug_vs_narrative.png
 
-What this fixes relative to the first Antigravity run
-  1. One median definition everywhere: median over the 3 runs per record, then median across records.
-  2. Dumbbell chart values are reproduced from the saved span data. The narrative dot is the median
-     narrative CER on the same 29 records that contain drug names.
-  3. DATE, DOSE and VITALS_VALUE spans are scored as exact match (no partial credit, 50 mg != 500 mg).
-     A span counts as correct when its text (ignoring case and whitespace) occurs in the model output
+Method
+  1. RQ1 medians: median over the runs for each record, then median across records.
+  2. DATE, DOSE and VITALS_VALUE spans are scored as exact match (no partial credit, 50 mg != 500 mg).
+     A span is correct when its text (ignoring case and whitespace) occurs in the model output
      with digit boundaries, as many times as it occurs in the ground truth for that record.
-     DRUG_NAME keeps typo-tolerant CER, NARRATIVE keeps CER.
+     DRUG_NAME and NARRATIVE spans are scored with CER.
+  3. Each category is tested against narrative CER with a paired Wilcoxon test, Holm-corrected.
+  4. The drug name chart compares drug-name CER with narrative CER on the records that contain drug names.
 
-Usage:  python scripts/evaluation/rq3_rescore_and_figures.py [--tables results/tables] [--figures results/figures]
+Usage:  python scripts/evaluation/rq3_scoring_and_figures.py [--tables results/tables] [--figures results/figures]
 """
 import argparse, re
 from pathlib import Path
@@ -77,18 +77,17 @@ def main():
 
     comb = pd.read_csv(T / "results_ALL_COMBINED.csv")
     outputs = pd.read_csv(T / "merged_final_document_level.csv")
-    spans = pd.read_csv(T / "rq3_span_results_2.0.csv")
+    spans = pd.read_csv(T / "rq3_span_alignment.csv")
 
-    # --- 1. one median definition
+    # --- 1. RQ1 summary
     agg = comb.groupby(["model", "record_id"])[["cer_raw", "wer_raw", "cer_normalized", "wer_normalized"]].median().reset_index()
     summ = agg.groupby("model")[["cer_raw", "wer_raw", "cer_normalized", "wer_normalized"]].median()
     summ["n_records"] = agg.groupby("model").record_id.nunique()
-    summ["cer_norm_median_all_rows_old_table"] = comb.groupby("model").cer_normalized.median()
-    summ = summ.loc[MODELS]; summ.round(6).to_csv(T / "results_summary_corrected.csv")
+    summ = summ.loc[MODELS]; summ.round(6).to_csv(T / "results_summary.csv")
 
-    # --- 3. exact-match re-scoring and per-category tests against narrative
+    # --- 2. exact-match scoring and per-category tests against narrative
     s = score_exact(spans, outputs)
-    s.to_csv(T / "rq3_span_results_rescored.csv", index=False)
+    s.to_csv(T / "rq3_span_results.csv", index=False)
     g = s.groupby(["model", "record_id", "category"]).score
     rec = g.mean().rename("mean").to_frame().join(g.median().rename("median")).reset_index()
     rec["rec_err"] = np.where(rec.category.isin(EXACT), rec["mean"], rec["median"])
@@ -104,7 +103,7 @@ def main():
                              metric="exact-match error rate" if cat in EXACT else "median CER",
                              n_records=len(j), category_median=j.c.median(), narrative_median_cer=j.n.median(),
                              wilcoxon_stat=st, p_value=p))
-    t = pd.DataFrame(rows); t["p_holm"] = holm(t.p_value.fillna(1)); t.to_csv(T / "rq3_test_results_corrected.csv", index=False)
+    t = pd.DataFrame(rows); t["p_holm"] = holm(t.p_value.fillna(1)); t.to_csv(T / "rq3_test_results.csv", index=False)
 
     # --- figure 1
     d = summ.cer_normalized.sort_values()
@@ -141,7 +140,7 @@ def main():
               loc="upper right", bbox_to_anchor=(1, 0.98), frameon=False)
     for sp in ("top", "right"): ax.spines[sp].set_visible(False)
     fig.savefig(F / "rq3_drug_vs_narrative.png", dpi=400, bbox_inches="tight"); plt.close(fig)
-    print("wrote corrected tables and figures")
+    print("wrote tables and figures")
 
 
 if __name__ == "__main__":
