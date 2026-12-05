@@ -113,7 +113,7 @@ If you use this benchmark, please cite the paper (see `CITATION.cff`).
 
 ## Contributors
 
-Created by David Adeyinka, with Victor Ogundele and the ML Collective Africa Medical Imaging Focus group, through the Internal Medicine Interest Group of Nigeria (IMGN).
+Created by David Adeyinka, with Victor Ogundele and the MLC Africa: Medical Imaging Focus Group (ML Collective), through the Internal Medicine Interest Group of Nigeria (IMGN).
 
 ## Results
 
