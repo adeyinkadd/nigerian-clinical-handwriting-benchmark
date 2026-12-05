@@ -65,3 +65,16 @@ The narrative dot is the median narrative CER on the 29 records that contain dru
   A model that writes ditto marks or omits repeated rows is penalised.
 * Dates are scored on the written form. "29|12|23" for "29/12/23" is an error. Treating separators as equivalent lowers date error for GPT-5 from 0.214 to 0.166
   and for GPT-4o from 0.246 to 0.211 (not applied here).
+
+## Provenance and reproducibility
+
+* **Final data.** The 24 July results files are the final version: `results_ALL_COMBINED.csv`, `results_per_record_ALL.csv` and `merged_final_document_level.csv`. The copy on the author's laptop and the copy on Google Drive are byte-identical. Earlier Drive versions (8 to 11 July, including `results_COMPLETE`, `results_v3` and `results_PROGRESS`) include Gemini and use pre-cleanup ground truth, and are superseded.
+* **Run counts.** The frontier models (GPT-5, GPT-4o, Claude Opus, Claude Sonnet) have three runs each. The open-source models (Qwen3-VL, OlmoOCR, PaddleOCR-VL) have one run each (61 records). Run-to-run variability was expected only from the frontier models, so the open-source models were run once. Any "three scoring runs, median-aggregated" statement applies to the frontier models only.
+* **Tables here are computed from the final CSVs** by `scripts/evaluation/rq3_rescore_and_figures.py` and the evaluation scripts, and match the cell outputs.
+* **Statistics reported outside this repo.** The Friedman test (chi-square 136.3, p = 6.0e-27), the RQ4 frontier vs open-source comparison and the RQ5 values come from a separate statistics session on the final Excel sheet. They were re-checked against the final CSVs:
+  * Friedman: reproduces.
+  * RQ4: frontier 0.164 vs open-source 0.385 (ratio 0.43, p = 1.3e-10), reproduces when each record's score is the mean across the models in the group.
+  * RQ5: GPT-5 0.104, Claude Opus 0.117, Claude Sonnet 0.153, reproduces.
+* **Not reproduced.** The per-model medians shown on the DLI 2026 slide 7 (GPT-5 0.127, Claude Opus 0.129, Qwen3-VL 0.171, OlmoOCR 0.249, PaddleOCR-VL 0.369) match no file in the repo, Drive or laptop. The final data gives 0.104, 0.117, 0.164, 0.238 and 0.366. Use the values in the RQ1 table above.
+* **Scoring differences.** DLI slide 10 used a more lenient date/dose/vitals score (digits and separators only, units ignored). The tables here use strict exact match, so values are lower.
+* **RQ2.** The legibility ratings are not in the repo CSVs. The only candidate source is the Google Sheet "AMR Corpus - Independent Legibility Audit (Responses)", which has not been incorporated.
