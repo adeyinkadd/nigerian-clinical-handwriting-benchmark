@@ -1,0 +1,36 @@
+Vital Signs Chart
+
+Patient: Miss J.I
+
+Age: 12 years
+
+Gender: Female
+
+Ward: Paediatric ward
+
+Diagnosis: Acute kidney injury
+
+Date                Time         Temperature(°C) Pulse Rate   Respiratory   Blood
+                                                 (bpm)        Rate (cpm)    Pressure(mmHg)
+
+[DATE]10/03/2026[/DATE]          [DATE]12:00        [/DATE]38.2            85           20            150/100
+
+[DATE]10/03/2026[/DATE]          [DATE]16:00        [/DATE]38.4            88           20            148/96
+
+[DATE]10/03/2026[/DATE]          [DATE]20:00        [/DATE]38.1            90           21            134/95
+
+[DATE]11/03/2026[/DATE]          [DATE]08:00        [/DATE]38.1            88           19            140/94
+
+[DATE]11/03/2026[/DATE]          [DATE]12:00        [/DATE]37.9            90           20            136/90
+
+[DATE]11/03/2026[/DATE]          [DATE]16:00        [/DATE]37.9            86           20            130/90
+
+[DATE]11/03/2026[/DATE]          [DATE]20:00        [/DATE]37.6            84           18            132/86
+
+[DATE]12/03/2026[/DATE]          [DATE]08:00        [/DATE]37.7            86           20            130/88
+
+[DATE]12/03/2026[/DATE]          [DATE]12:00        [/DATE]37.4            82           18            126/84
+
+[DATE]12/03/2026[/DATE]          [DATE]16:00        [/DATE]37.1            84           16            128/80
+
+[DATE]12/03/2026[/DATE]          [DATE]20:00        [/DATE]36.9            80           18            120/78

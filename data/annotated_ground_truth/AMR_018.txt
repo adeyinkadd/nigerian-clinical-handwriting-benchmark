@@ -1,0 +1,74 @@
+NAME: F. O
+AGE: 19 years
+SEX: Male
+ADDRESS: Mission Proad, Benin City
+MARITAL STATUS: Single
+OCCUPATION: Pharmaceutical Apprentice
+RELIGION: Christian
+LEVEL OF EDUCATION: Secondary
+TRIBE: Urhobo
+INFORMANT: Patient
+
+CLINICAL HISTORY
+
+A. PRESENTING COMPLAINTS:
+- Severe generalized bone pain - 3 days
+- Fever - 2 days
+- General body weakness - 1 day
+
+B. HISTORY OF PRESENTING COMPLAINTS:
+Patient is a known case of Sickle Cell Disease who was apparently well until 3 days ago when he developed severe generalized bone pain, involving the lower limbs and lower back. Pain was sudden in onset, severe (8/10), dull and persistent, no radiation, worse with movement and exposure to cold, slightly relieved by over-the-counter analgesics. He developed a fever 2 days ago, described as intermittent and low grade.
+There is associated generalized body weakness, no cough or chest pain, no abdominal swelling, no jaundice noticed. He reports similar episodes in the past, with the last episode about 6months ago, which required a hospital admission. There was a history of recent exposure to cold weather and poor fluid intake prior to onset.
+
+C. REVIEW OF SYSTEMS
+- Respiratory: no cough, no difficulty breathing
+- CVS: No palpitations
+
+- GIT: No abdominal pain, no vomiting
+- CNS: No headache, no loss of consciousness
+
+D. PAST MEDICAL HISTORY
+Patient was diagnosed with Sickle Cell Disease in childhood. He has had multiple previous hospital admissions for painful crises. No history of stroke, leg ulcer or priapism.
+
+E. DRUG HISTORY
+Patient is on a regular use of [DRUG_NAME]folic acid[/DRUG_NAME], occasional use of analgesics. No known drug allergies.
+
+F. FAMILY AND SOCIAL HISTORY
+Patient is from a polygamous Family Setting, with his mother being the first of 2 wives. Patient is the second born with 2 brothers. No siblings with sickle call disease. Patient does not drink alcohol or smoke tobacco in any form. Patient has poor hydration habits.
+
+PHYSICAL EXAMINATION
+
+A. GENERAL
+Patient is in painful distress, pale, not jaundiced, mild dehydration, no lymphadenopathy.
+
+B. VITAL SIGNS
+- Temperature: 38°C
+- Pulse: [VITALS_VALUE]102 bpm[/VITALS_VALUE]
+- Respiratory rate: 22cpm
+- Blood pressure: 110/70 mmHg
+- SpO2 : [VITALS_VALUE]97%[/VITALS_VALUE] on room air
+
+C. MUSCULOSKELETAL
+No joint swelling, marked tenderness over long bones (femur, tibia)
+
+D. ABDOMEN
+Abdomen was soft, non-tender, no hepato-splenomegaly
+
+E. RESPIRATORY
+Clear breath sounds
+
+F. CARDIOVASCULAR
+Tachycardia, soft systolic murmur
+
+WORKING DIAGNOSIS
+Vaso-occlusive crises in a patient with Sicke-cell Disease
+
+PLAN
+- Admit patient
+- [DRUG_NAME]IV Fluids[/DRUG_NAME] ([DRUG_NAME]Normal Saline[/DRUG_NAME])
+- Analgesics ([DRUG_NAME]Paracetamol[/DRUG_NAME], NSAIDs)
+- Oxygen if needed
+- Antipyretics
+- Investigations: Full Blood Count, Malaria test, Peripheral bleed Film,
+Urinalysis, Serum electrolytes, urea and creatinine
+- Monitor vital signs

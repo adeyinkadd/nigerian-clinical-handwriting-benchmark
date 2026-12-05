@@ -1,0 +1,19 @@
+Case Scenario 2 - Diabetic Ketoacidosis
+A 19-year-old female is brought to the emergency unit with vomiting, abdominal pain, excessive urination, and progressive weakness for 3 days.
+Relatives report she became confused a few hours before presentation.
+
+On examination
+She is dehydrated
+Pulse [VITALS_VALUE]124 bpm[/VITALS_VALUE]
+Blood pressure 90/60 mmHg
+Deep rapid breathing (Kussmaul respiration)
+Fruity odor on breath
+Glasgow Coma Scale 12/15
+
+Investigations
+Random blood glucose 28 mmol/L
+Urine ketones - strongly positive
+Arterial blood gas - metabolic acidosis
+
+Diagnosis
+Diabetic ketoacidosis secondary to Type 1 diabetes mellitus

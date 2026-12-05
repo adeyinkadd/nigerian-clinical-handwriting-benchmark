@@ -1,0 +1,19 @@
+PRESCRIPTION NOTE
+
+Hospital Number: 2026/HG/001
+Patient Name: Aisha Mohammed
+Age/Sex: 22/F
+Date: [DATE]15/03/2026[/DATE]
+
+Diagnosis: Uncomplicated malaria
+
+Medications
+1.   Tab [DRUG_NAME]Artemether[/DRUG_NAME]-[DRUG_NAME]Lumefantrine[/DRUG_NAME] (20/120 mg)
+     •    4 tablets stat, then 4 tablets after 8 hours
+     •    Then 4 tablets twice daily for 2 days
+2.   Tab [DRUG_NAME]Paracetamol[/DRUG_NAME] [DOSE]500 mg[/DOSE]
+     •    1 tablet every 8 hours × 3 days
+3.   Tab [DRUG_NAME]Metoclopramide[/DRUG_NAME] [DOSE]10 mg[/DOSE]
+     •    1 tablet every 8 hours × 2 days (for vomiting)
+4.   Oral Rehydration Solution ([DRUG_NAME]ORS[/DRUG_NAME])
+     •    Drink after each vomiting episode

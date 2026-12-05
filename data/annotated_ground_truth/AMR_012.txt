@@ -1,0 +1,35 @@
+Laboratory Request Form
+
+Patient Information
+
+Patient Name: Miss J.I               Age: 12 years
+
+Patient ID: 2026/PD/1266             Sex: Female
+
+Physician Name: Dr Naya Iyare        Date: [DATE]10/03/2026[/DATE]
+
+Clinical Note
+
+Oliguria 2/52, vomiting 2/52, generalized edema 1/52, fever 1/52, abdominal pain 2/7.
+
+Suspected AKI with nephrotic overlap -?
+
+Requested Tests
+
+☑ Complete Blood Count
+
+☑ Renal Function Test (urea, creatinine, eGFR)
+
+☑ Electrolytes
+
+☑ Urinalysis
+
+☑ Serum Albumin
+
+☑ Urine Protein / Creatinine Ratio
+
+                                                        Dr. N. Iyare
+
+                                                        Date: [DATE]10/03/2026[/DATE]
+
+                                                        Results to be reported urgently

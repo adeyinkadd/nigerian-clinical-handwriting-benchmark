@@ -1,0 +1,17 @@
+35-002-Syn
+Pediatric Outpatient Clinic
+
+Name: U.T.
+
+Sex: Male
+
+Age: 9 years
+
+Diagnosis: Chickenpox
+
+Prescription:
+
+   ●   Calamine lotion – apply to affected areas twice daily for 5 days
+   ●   Loratadine tablet 10mg daily for 5 days
+   ●   Zinc tablets 20mg daily for 10 days
+   ●   [DRUG_NAME]Vitamin C[/DRUG_NAME] tablets 2 tablets 3 times daily for 2 weeks

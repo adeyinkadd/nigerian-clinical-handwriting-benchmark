@@ -1,0 +1,31 @@
+LAB REQUEST FORM
+Date: [DATE]12/03/2026[/DATE]
+
+PATIENT INFORMATION
+
+Name: F. O
+
+Age: 19 years
+
+Sex: Male
+
+Hospital number: 2026/SC/015
+
+Ward/Clinic: Male Medical Ward
+
+INVESTIGATIONS REQUIRED
+
+  1. Full Blood Count
+  2. Reticulocyte count
+  3. Peripheral blood film
+  4. Malaria parasite test
+  5. Serum electrolytes, Urea and Creatinine
+
+CLINICAL DETAILS
+Known HbSS patient presenting with:
+- Generalized body pain
+- Fever
+- Weakness
+
+? Vaso-occlusive crisis
+? Underlying infection

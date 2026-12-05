@@ -1,0 +1,62 @@
+record_id,rater_a,rater_b
+AMR_001,Mostly legible,Mostly legible
+AMR_002,Clearly legible,Clearly legible
+AMR_003,Mostly legible,Mostly legible
+AMR_004,Clearly legible,Clearly legible
+AMR_005,Mostly legible,Mostly legible
+AMR_006,Mostly legible,Mostly illegible
+AMR_007,Mostly illegible,Mostly illegible
+AMR_008,Mostly illegible,Mostly legible
+AMR_009,Mostly legible,Mostly legible
+AMR_010,Mostly illegible,Mostly illegible
+AMR_011,Mostly legible,Mostly legible
+AMR_012,Mostly legible,Mostly legible
+AMR_013,Clearly legible,Clearly legible
+AMR_014,Mostly legible,Clearly legible
+AMR_015,Clearly legible,Clearly legible
+AMR_016,Clearly legible,Clearly legible
+AMR_017,Clearly legible,Clearly legible
+AMR_018,Clearly legible,Clearly legible
+AMR_019,Clearly legible,Clearly legible
+AMR_020,Clearly legible,Clearly legible
+AMR_021,Mostly illegible,Mostly legible
+AMR_022,Clearly legible,Clearly legible
+AMR_023,Illegible,Mostly illegible
+AMR_024,Illegible,Mostly legible
+AMR_025,Mostly legible,Clearly legible
+AMR_026,Mostly legible,Clearly legible
+AMR_027,Mostly illegible,Clearly legible
+AMR_028,Mostly illegible,Clearly legible
+AMR_029,Mostly legible,Illegible
+AMR_030,Mostly legible,Mostly legible
+AMR_031,Clearly legible,Clearly legible
+AMR_032,Mostly legible,Mostly legible
+AMR_033,Clearly legible,Mostly legible
+AMR_034,Mostly legible,Mostly illegible
+AMR_035,Mostly legible,Mostly legible
+AMR_036,Mostly legible,Mostly illegible
+AMR_037,Mostly legible,Mostly legible
+AMR_038,Mostly legible,Mostly legible
+AMR_039,Mostly legible,Mostly legible
+AMR_040,Mostly legible,Mostly legible
+AMR_041,Mostly legible,Mostly legible
+AMR_042,Mostly illegible,Mostly illegible
+AMR_043,Mostly legible,Mostly legible
+AMR_044,Mostly legible,Mostly illegible
+AMR_045,Clearly legible,Mostly legible
+AMR_046,Mostly legible,Mostly illegible
+AMR_047,Mostly legible,Mostly illegible
+AMR_048,Mostly legible,Mostly legible
+AMR_049,Mostly legible,Mostly illegible
+AMR_050,Clearly legible,Mostly legible
+AMR_051,Mostly legible,Mostly legible
+AMR_052,Mostly legible,Mostly legible
+AMR_053,Mostly illegible,Illegible
+AMR_054,Mostly legible,Illegible
+AMR_055,Mostly legible,Mostly illegible
+AMR_056,Mostly legible,Mostly legible
+AMR_057,Clearly legible,Mostly legible
+AMR_058,Clearly legible,Mostly legible
+AMR_060,Mostly legible,Mostly legible
+AMR_061,Mostly legible,Clearly legible
+AMR_062,Clearly legible,Clearly legible

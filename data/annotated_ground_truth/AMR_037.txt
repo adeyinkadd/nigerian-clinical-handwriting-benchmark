@@ -1,0 +1,47 @@
+Elizabeth Iwunna
+
+Clinical Summary
+
+[DATE]23/03/26[/DATE]
+
+[DATE]10:51am[/DATE]
+
+A 38 y/ọ booked now P2A2 who delivered via SVD yesterday @EGA of 38 wks+6 days.
+
+Outcome was a live male neonate with Apgar score of 8¹9⁵ and birth weight of [VITALS_VALUE]3.5kg[/VITALS_VALUE].
+
+There was good fetomaternal outcome.
+
+Baby was commenced on breastfeeding yesterday.
+
+Patient is currently on Tabs [DRUG_NAME]haematinics[/DRUG_NAME] and antibiotics and is regular with her medications.
+
+Vitals are stable as seen on nurses chart.
+
+BP range over the last 24 hours = 120-130/70-80 mmHg
+
+C/O = Nil Fresh Complaint
+
+O/E = A young woman conscious and alert, in no obvious distress. Anicteric, acyanosed, afebrile, not pale, not dehydrated, nil bilateral pitting pedal edema.
+
+CVS = PR – [VITALS_VALUE]74bpm[/VITALS_VALUE], BP – [VITALS_VALUE]130/90 mmHg[/VITALS_VALUE]
+
+Abd – Full and moves with respiration
+
+Nil area of tenderness
+
+Uterine size is 18/52 and uterus is well contracted.
+
+V/E = N/V/V
+
+Applied sanitary pad stained with normal lochia
+
+Assessment: Stable post partum
+
+PLAN
+
+1. Do post partum PCV
+2. CT ongoing medications
+3. CT other lines of mgt
+
+Dr Okechukwu

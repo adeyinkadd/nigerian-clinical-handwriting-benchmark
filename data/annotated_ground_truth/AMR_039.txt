@@ -1,0 +1,17 @@
+Name: Elizabeth Iwunna
+
+Age: 38 yrs
+
+Sex: Female
+
+F/No: 148151
+
+Date: [DATE]23/03/2026[/DATE]
+
+PRESCRIPTION NOTE
+
+Tabs [DRUG_NAME]Labetalol[/DRUG_NAME] [DOSE]200mg[/DOSE] bd ×3/7
+
+Tabs [DRUG_NAME]Aldomet[/DRUG_NAME] [DOSE]500mg[/DOSE] bd ×3/7
+
+Dr Okechukwu

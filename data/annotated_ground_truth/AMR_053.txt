@@ -1,0 +1,21 @@
+Vital Signs Monitoring Chart
+
+Name of Patient: Mrs Q. S.
+
+Sex: Female
+
+Age: 34 years
+
+Date: [DATE]23rd March 2026[/DATE]
+
+Diagnosis: Pulmonary Tuberculosis
+
+ - Blood Pressure: 100/70 mmHg
+
+ - Pulse Rate: [VITALS_VALUE]110 bpm[/VITALS_VALUE]
+
+-Respiratory Rate: 22 breaths/min
+
+ - Temperature: 37.8°C
+
+ - SpO2: [VITALS_VALUE]95%[/VITALS_VALUE] in room air

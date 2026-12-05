@@ -1,0 +1,25 @@
+Case Scenario 1 - Congestive Cardiac Failure
+A 62-year-old man presents with progressive shortness of breath for 3 months. Initially he became breathless on exertion, but now he is breathless while lying flat and requires three pillows to sleep. He also complains of bilateral leg swelling, easy fatigability, nocturnal cough, and reduced exercise tolerance. He has a history of poorly controlled hypertension for 15 years and was previously admitted for hypertensive heart disease.
+
+On examination
+Pulse [VITALS_VALUE]110 bpm[/VITALS_VALUE]
+Blood pressure 170/100 mmHg
+Raised jugular venous pressure
+Bilateral pitting pedal edema
+Bibasal lung crepitations
+Displaced apex beat
+Third heart sound present
+
+Investigations
+Chest X-ray - cardiomegaly with pulmonary edema
+ECG - left ventricular hypertrophy
+
+Diagnosis
+Congestive cardiac failure secondary to hypertensive heart disease
+
+Prescription
+Oxygen therapy
+Diuretics (e.g., [DRUG_NAME]Furosemide[/DRUG_NAME])
+ACE inhibitors (e.g., [DRUG_NAME]Lisinopril[/DRUG_NAME])
+Fluid and salt restriction
+Blood pressure control

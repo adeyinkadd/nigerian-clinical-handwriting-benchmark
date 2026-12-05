@@ -1,0 +1,16 @@
+35-005-Syn
+Infectious Disease Unit
+
+Name: C.S.
+
+Age: 7 years
+
+Sex: Male
+
+Diagnosis: Uncomplicated Malaria
+
+Prescription:
+
+   ●   Tablets ACT (Artemisinin-based Combination Therapy) – 20/120 2 tablets twice daily
+       for 3 days
+   ●   Tablets [DRUG_NAME]Paracetamol[/DRUG_NAME] [DOSE]250 mg[/DOSE] – orally every 6–8 hours for 3 days

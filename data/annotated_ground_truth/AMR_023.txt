@@ -1,0 +1,22 @@
+Laboratory Request Form
+
+Patient Name: Samuel Ogunleye
+Age: 35 years
+Sex: Male
+Hospital No: MED/004/26
+Date: [DATE]23/03/2026[/DATE]
+
+Requesting Doctor: Dr. A. Johnson
+
+Clinical Details:
+Fever for 5 days, weakness, headache
+
+Investigations Requested:
+FBC
+Malaria Parasite Test
+Widal Test
+Blood Culture
+
+Specimen: Blood
+Priority: Routine
+Signature:

@@ -1,0 +1,36 @@
+Patient Visit Note
+
+Patient Name: Chinedu Okafor
+Age: 28 years
+Sex: Male
+Hospital No: MED/001/26
+Date: [DATE]23/03/2026[/DATE]
+
+Chief Complaint:
+Burning chest pain for 3 days
+
+History of Present Illness:
+Patient reports a burning sensation in the epigastric region radiating to the chest, worsens after meals and when lying down. No vomiting. No history of trauma.
+
+Past Medical History:
+No known chronic illness
+No previous surgeries
+
+Drug History:
+Occasional use of antacids
+
+Allergies:
+No known drug allergies
+
+Physical Examination:
+Pulse: [VITALS_VALUE]82 bpm[/VITALS_VALUE]
+BP: [VITALS_VALUE]120/80 mmHg[/VITALS_VALUE]
+Abdomen: Mild epigastric tenderness
+
+Assessment:
+Likely GERD
+
+Plan:
+[DRUG_NAME]Omeprazole[/DRUG_NAME] [DOSE]20 mg[/DOSE] daily
+Lifestyle modification
+Review in 1 week

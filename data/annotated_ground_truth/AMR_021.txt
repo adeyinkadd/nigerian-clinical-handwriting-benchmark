@@ -1,0 +1,13 @@
+Nursing Vital Signs Chart
+
+Patient Name: Amina Bello
+Hospital No: MED/002/26
+Date: [DATE]23/03/2026[/DATE]
+
+Time       Temp (°C)   Pulse   Resp   BP
+[DATE]8:00 AM[/DATE]    37.2        78      18     110/70
+[DATE]12:00 PM[/DATE]   37.5        82      20     115/75
+[DATE]4:00 PM[/DATE]    37.3        80      18     112/72
+[DATE]8:00 PM[/DATE]    37.0        76      17     110/70
+
+Remarks: Patient stable. No fever spikes.

@@ -1,0 +1,13 @@
+VITAL SIGNS CHART
+
+Name: Elizabeth Iwunna
+
+Ward: Post Natal Ward
+
+Date         Temp.       PR        BP         RR      Time
+[DATE]23/03/26[/DATE]     37.1°C      60bpm     120/70     20cpm   [DATE]1:53pm[/DATE]
+                                   mmHg
+[DATE]23/03/26[/DATE]     36.8°C      68bpm     130/70     18cpm   [DATE]3:53pm[/DATE]
+                                   mmHg
+[DATE]23/03/26[/DATE]     37.0°C      70bpm     120/70     20cpm   [DATE]6:00pm[/DATE]
+                                   mmHg

@@ -1,0 +1,43 @@
+LAB REQUEST FORM (Chemical Pathology)
+
+Ward/Clinic: EPU                                             Age: 16 years
+
+Surname: A                                                   Hosp. No.: 202xxx
+
+Other names: A.H                                             Lab No.: 081xxx
+
+Address: Bolari                                              Dr. Signature
+
+Date: [DATE]24/03/2026[/DATE] [DATE]4:12pm[/DATE]                                      Collection Time: [DATE]4:12pm[/DATE]
+
+Type of Specimen: Blood, Urine
+
+Clinical Details: Abd. Pain x10/7, loose stool x5/7, fever & vomiting x2/7
+
+Comments:
+
+ Serum/Plasma                                        Results (mmol/L)
+ Sodium (135-152)                                    130
+ Potassium (3.0-5.2)                                 2.4
+ Chloride (95-110)                                   96
+ Bicarbonate (20-30)                                 25
+ Urea (2.5-9.1)                                      2.4
+ Uric acid (142-420)                                 156 (µmol/L)
+ Creatine (44-132)                                   47 (µmol/L)
+
+URINALYSIS
+ Protein                                             Trace
+ Glucose                                             Negative
+ Bilirubin                                           Negative
+ Urobilinogen                                        Increased
+ Ketones                                             Positive; +1
+ pH                                                  5.0
+ S.G                                                 1.020
+ Nitrite                                             Negative
+ Blood                                               Negative
+ Microalbumin                                        0.15
+ Leukocyte                                           Negative
+
+Comments:
+Name of Lab. Technician:
+Signature:

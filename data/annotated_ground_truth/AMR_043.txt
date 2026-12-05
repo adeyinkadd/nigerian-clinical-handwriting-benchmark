@@ -1,0 +1,11 @@
+PRESCRIPTION NOTE
+
+ Name: Miss Emma Eve           Age/Gender: 25 years/ F   Hospital ID: 5430546HG
+  DOB: [DATE]9/2/2001[/DATE]                 Mobile No: 08086084401   Payor: Health NG
+
+- IV [DRUG_NAME]Ceftriaxone[/DRUG_NAME] 1 gm 12 hourly for 3days
+- IV [DRUG_NAME]PCM[/DRUG_NAME] 1 gm 8 hrly for 3days
+- Tabs [DRUG_NAME]Keppra[/DRUG_NAME] [DOSE]1g[/DOSE] 12 hourly for 1month
+- Tab Chymoral 2 8hrly for 5days
+- IV [DRUG_NAME]Metoclopramide[/DRUG_NAME] [DOSE]10mg[/DOSE] 8 hrly for 1day
+- Tab [DRUG_NAME]Montelukast[/DRUG_NAME] [DOSE]10mg[/DOSE] daily for 1week

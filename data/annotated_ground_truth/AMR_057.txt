@@ -1,0 +1,65 @@
+8-002-truth/Male/74yrs/Accident and Emergency
+
+A 74yr old store keeper of a hotel who resides at GRA area of Lagos state. He is a christian, Igbo tribe. He was referred from WXYZ hospital.
+
+Presenting Complaint: Abdominal Pains x 1/52 (1 week duration)
+
+Progressive Abdominal distension x 1/52
+
+Difficulty passing stool x 1/52
+
+Informant: Daughter
+
+He came home from work 1 week ago complaining of abdominal pains.
+Which was said to be gradual in onset, generalized, on & off, dull aching, non radiating with no known aggravating nor relieving factors. Nil history of fever, vomiting, diarrhoea. However there was associated abdominal distension which was progressive in nature. There was also a positive history of inability to pass stool of about 1 week duration until yesterday when he struggled to pass a pellet of stool which was said to be non mucoid, non bloody.
+
+Relatives also noticed he has lost significant amount of weight in recent times. He has presented to some peripheral hospitals over 5 days before he was referred here from WXYZ hospital for expert care. Nil known comorbidities, No prior history of surgery or blood transfusion. No alcohol or cigarette smoking. No prior history of similar occurrence.
+
+O/E: Elderly man, in obvious respiratory & painful distress, not pale, anicteric, moderately dehydrated, no oedema
+
+Vital signs: BP: [VITALS_VALUE]150/89mmHg[/VITALS_VALUE], PR: [VITALS_VALUE]110bpm[/VITALS_VALUE], RR: [VITALS_VALUE]36cpm[/VITALS_VALUE], Sp02: [VITALS_VALUE]87%[/VITALS_VALUE] on RA, 92% on supplemental 02 via non-rebreather facemask at 10L/min.
+
+Abdomen: NG(nasogastric) tube in situ- drained about 30mls of dark coloured effluent, Distended & tensed, Organs not palpable. Tympanitic, BS(bowel sounds): Hypoactive.
+
+Digital Rectal Examination(DRE): Good perineal hygiene, Good sphincteric tone. Nil external Hemorrhoids, Rectum is empty, Nil palpable mass, Prostrate Slighly enlarged, Internal hemorrhoid felt at 9 O’clock, Examining finger Clean.
+
+Chest: RR: [VITALS_VALUE]36cpm[/VITALS_VALUE], Equal air entry bilaterally, Vesicular breath sounds, with transmitted sound.
+
+UGS: Urethral catheter Insitu draining concentrated urine.
+
+Abdominal Xray Done: shows multiple dilated large bowels.
+
+EUCr done([DATE]21/02/26[/DATE]):
+
+K: 2.87mmol/L[Low], Na: 150mmol/L, Cl: 117mmol/L, Creatinine:
+124.65mmol/L, other parameters are Normal
+
+Viral markers ([DATE]21/2/26[/DATE]): All non reactive
+
+Diagnosis: Intestinal Obstruction 2 ? Sigmoid Volvulus with Hypokalaemia.
+
+Plan:
+
+FBC, EUCr, Viral markers,
+
+[DRUG_NAME]GXM[/DRUG_NAME] [DOSE]3 units[/DOSE] of Blood
+
+NPO, repass NG tube
+
+IVF [DRUG_NAME]Ringers lactate[/DRUG_NAME] alternating with 5% Dextrose water 500mls q4h.
+
+Reduced Na containing fluids
+
+Add 30mmol KCI each 500mls of fluid x 24hrs
+
+IV [DRUG_NAME]Ceftriaxone[/DRUG_NAME] [DOSE]1g[/DOSE] q12h
+
+IV [DRUG_NAME]Flagyl[/DRUG_NAME] [DOSE]500mg[/DOSE] q8h
+
+Ct on intranasal oxygen (INo2)
+
+Transfuse with 2 unit of blood if PCV is less than 27%
+
+Monitor input/Output
+
+Monitor vital signs closely

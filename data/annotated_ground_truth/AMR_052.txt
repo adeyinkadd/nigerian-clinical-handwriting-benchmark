@@ -1,0 +1,79 @@
+Patient Visit Note
+
+Patient is Mr C.Y, a 20 year old Muslim Yoruba student. He resides in Tanke, Ilorin Kwara state.
+
+He presented about 4 hours ago on account of
+
+Fever × 10/7
+
+Vomiting (3 episodes) × 3/7
+
+Generalized body weakness ×1/7
+
+Patient was in his usual state of health until 10 days ago when fever began. It was described to be high, continuous but worse at night. There was associated chills, rigors and mild headache. The headache was said to be dull, worsens after strenuous activities but relieved by [DRUG_NAME]Paracetamol[/DRUG_NAME].
+
+There was no history of sore throat, cough, nasal discharge or drenching night sweats. He doesn't sleep under insecticide treated nets, and his hostel which he moved into about 2 months ago is surrounded by stagnant water.
+
+Since onset of fever, he tries to take cold baths and [DRUG_NAME]Paracetamol[/DRUG_NAME] which temporarily relieves it.
+
+Vomiting began 3 days prior to presentation. Was sudden in onset, non projectile and of about 3 episodes. Vomitus was about 50mls per episode. It contained recently ingested meals, was billous, non bloody, non mucosal. Vomiting was said to occur immediately after taking meals but he doesn't recall taking uncooked food or food prepared under unsanitary conditions. There was associated anorexia but no passage of loose stools.
+
+The generalised body weakness began a day prior to presentation. It was insidious in onset and progressed from patient being unable to sit up to being unable to lift head up. No history of bleeding from any part of his body.
+
+Worsening of symptoms led to patient presenting at the accident and emergency and has being placed on Intravenous [DRUG_NAME]Normal Saline[/DRUG_NAME] since presentation.
+
+He is not a known hypertensive or diabetic mellitus patient, not a known Peptic ulcer disease patient and his genotype is unknown.He has no prior history of hospital admission and no prior history of surgery or blood transfusion.
+
+He is the first of 4 children in a monogamous family setting, no family member known to him has had similar symptoms.
+
+He doesn't drink alcohol or smoke cigarettes.
+
+He uses over the counter pain relievers and has no known drug allergies.
+
+Review of systems was not contributory.
+
+On examination, I met a young man who was conscious, alert, pale, febrile (38.5 degrees centigrade), jaundiced, dehydrated, acutely ill looking with no signs of digital clubbing or pedal edema.
+
+CNS: Concious, oriented in time place and person but irritable. Pupils were 3mm bilaterally reactive to light. No neck stiffness, no signs of meningeal irritation. Tone is intact.
+
+RS: Not in any obvious respiratory distress, Chest is bilaterally symmetrical with equal chest expansion.
+Tracheal is central, tactile fremitus is present, percussion note is resonant, breath sounds are vesicular.
+
+CVS: Apex beat is heard at 5th Intercoastal Space, Mid Clavicular Line, Heart sounds S1, S2 are heard with no additional sounds.
+
+GIT: Abdomen is mildly distended. Moves with respiration. No tenderness on light palpation. On deep palpation, liver and spleen are palpably enlarged. Kidneys are not ballotable. Bowel sounds are hypoactive(2 in 1 minute)
+
+Digital Rectal Examination: On inspection, has good perineal anal hygiene, intact anal sphincteric tone.
+On palpation, rectal mucosal was free, no of evidence of prolapse. Examining glove finger was stained with faeces and not bloody.
+
+In Summary, Patient is a 20 year old male who presented on account of Fever of 10 days duration Vomiting (3 episodes) of 3 days duration and generalised body weakness of 1 day duration. There was associated chills and rigors, headaches, anorexia and prostration but no convulsions, no loss of consciousness or passage of loose stools. He is jaundiced and abdomen is palpably enlarged. Since presentation, he has been placed on Intravenous [DRUG_NAME]Normal Saline[/DRUG_NAME].
+
+Differential diagnosis
+
+1. Severe Malaria
+
+2. Typhoid fever
+
+3. Sepsis
+
+4. Viral hepatitis
+
+Plan
+
+-Admit into the Accident and Emergency
+
+-Give IV [DRUG_NAME]Normal Saline[/DRUG_NAME] 1 Litre over 1 hour
+
+-Grouping, crossmatch and genotype
+
+- Electrolytes, Urea/Creatinine
+
+Malaria Parasite Test (thick/thin smear + RDT) urgent
+
+- Full Blood Count
+
+-Intravenous [DRUG_NAME]Artesunate[/DRUG_NAME] [DOSE]2.4mg[/DOSE]/kg IV STAT
+
+- Liver Function Test
+
+-Serum Bilirubin

@@ -1,0 +1,27 @@
+PATIENT VISIT NOTE
+
+   Name: Miss Emma Eve                Age/Gender: 25 years                    Hospital ID: 5430546HG
+   DOB: [DATE]9/2/2001[/DATE]                       Mobile No: 08086084401                  Payor: Health NG
+
+A 25 year old female, known seizure disorder patient, presented on account of buccal pain (with pain
+score of 9/10), swelling and ulcerations sustained yesterday after a seizure episode.
+Seizure episode occurred around 3pm the day before, no pre-ictal symptoms (no dizziness or headache),
+history of jerking movement, eye deviation, tongue biting or loss of consciousness couldn't be ascertained.
+She was unable to tell how long it lasted, she claimed she fell and hit her face on the floor, broke a tooth
+and sustained injuries around her buccal cavity, particularly the lips. Seizure was spontaneously aborted.
+She woke up to a pool of her blood and the broken tooth. No fecal or urinary incontinence. No post
+seizure confusion, drooling of saliva, or vomiting. No weakness.
+The last previous episode of seizure was October last year when she was not compliant on her routine
+medication. Couldn't say how many seizures she's had in the past. First diagnosed in 2018. Has been
+complaining about [DRUG_NAME]Keppra[/DRUG_NAME] although she ran out of stock since Monday and hasn't refilled. She takes
+alcohol occasionally. No family history of seizures.
+
+On account of injury sustained to her buccal cavity, she presented to a dentist earlier yesterday, had the
+tooth fixed and was given oral medications ([DRUG_NAME]Metronidazole[/DRUG_NAME], [DRUG_NAME]amoxicillin[/DRUG_NAME], [DRUG_NAME]ibuprofen[/DRUG_NAME], vit c, cough syrup,
+listerine, bonjela). Complained of headache and 3 episodes of vomiting which started after the dentist
+appointment. She then presented to the ER o/a buccal pain & swelling where she was stabilized and given
+pain meds.
+R.O.S: She also has a cough for about a month duration, non-productive, no hematemesis, no chest pain,
+difficulty breathing or fever, no contact with chronically coughing persons. She claimed it started 1month
+after she got a dog in October; and she had fever and cold during that period.
+Not hypertensive or diabetic. Not asthmatic or PUD patient. No known drug allergy. No surgical history.

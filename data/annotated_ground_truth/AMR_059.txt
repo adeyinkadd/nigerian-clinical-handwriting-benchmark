@@ -1,0 +1,18 @@
+NURSING OBSERVATION CHART
+
+Name: 8-004-syn
+Age: 15 months
+Gender: Male
+Hospital Number: WA20BI26
+Ward: Paediatric Ward
+Diagnosis: Acute Gastroenteritis
+
+Date       Time        Temp(°C)   Heart Rate    Respiratory rate   Oxygen
+                                   HR(bpm)       RR(cpm)            Saturation (SPO2)%
+[DATE]22/03/26[/DATE]   [DATE]04:00pm[/DATE]     36°C       142           44                 98
+[DATE]22/03/26[/DATE]   [DATE]12:00am[/DATE]     36.4       148           40                 95
+[DATE]22/03/26[/DATE]   [DATE]08:00pm[/DATE]     36.5       120           38                 100
+[DATE]22/03/26[/DATE]   [DATE]06:00am[/DATE]     36.3       129           32                 98
+[DATE]22/03/26[/DATE]   [DATE]04:00am[/DATE]     36.7       138           52                 96
+[DATE]22/03/26[/DATE]   [DATE]01:00am[/DATE]     36          126           46                 98
+[DATE]21/03/26[/DATE]   [DATE]11:30pm[/DATE]     36.7       131           36                 99

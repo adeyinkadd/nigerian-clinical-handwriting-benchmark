@@ -1,0 +1,11 @@
+NAME: Usamatu Amaka          HRN: 7401911
+AGE: Ad
+SEX: F
+DATE: 10 Oct, 2025
+
+                         Tab [DRUG_NAME]omeprazole[/DRUG_NAME] [DOSE]20mg[/DOSE] PO tds
+                      Cap [DRUG_NAME]Amoxicillin[/DRUG_NAME] [DOSE]500mg[/DOSE] bds        14/7
+                        Tab [DRUG_NAME]Clarithromycin[/DRUG_NAME] [DOSE]250mg[/DOSE] bds
+
+Physician Name                         Sign
+Dr. H Sani

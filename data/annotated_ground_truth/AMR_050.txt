@@ -1,0 +1,34 @@
+NURSING OBSERVATION CHART (1)
+Patient Name: Mr. Faleye Mansor
+Age/Sex: 58 years / Male
+Hospital Number: 2026/0482
+Ward: Male Medical Ward
+Diagnosis: Right-Sided Heart Failure
+Date of Admission: [DATE]20/03/2026[/DATE]
+
+        Date                 Time               Temp (°C)                Pulse (bpm)               Resp Rate (cpm)
+
+     [DATE]22/03/2026[/DATE]             [DATE]6:00am[/DATE]                 36.8                     102                          24
+
+     [DATE]22/03/2026[/DATE]             [DATE]10:00am[/DATE]                37.0                      98                          22
+
+     [DATE]22/03/2026[/DATE]             [DATE]2:00pm[/DATE]                 36.9                      96                          22
+
+     [DATE]22/03/2026[/DATE]             [DATE]6:00pm[/DATE]                 36.7                      94                          20
+
+NURSING OBSERVATION CHART (2)
+Patient Name: Miss Funmi Alaba
+Age/Sex: 31 years / Female
+Hospital Number: 2025/0391
+Diagnosis: Pulmonary Tuberculosis
+Date of Admission: [DATE]21/02/2025[/DATE]
+
+    Date            Time            Temp (°C)   Pulse (bpm)   Resp Rate (cpm)          BP (mmHg)         SpO2 (%)
+
+  [DATE]04/03/2025[/DATE]       [DATE]6:00am[/DATE]              38.5        110              26                  100/60                91
+
+  [DATE]04/03/2025[/DATE]      [DATE]10:00am[/DATE]              38.0        104              24                  105/65                92
+
+  [DATE]04/03/2025[/DATE]       [DATE]2:00pm[/DATE]              37.8        100              22                  110/70                94
+
+  [DATE]04/03/2025[/DATE]       [DATE]6:00pm[/DATE]              37.5         96              20                  110/70                95

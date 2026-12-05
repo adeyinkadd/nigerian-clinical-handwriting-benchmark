@@ -1,0 +1,10 @@
+Name: Mrs Soyeye Ibukun
+Age: Adult                    Hospital ID: 236101
+Date: [DATE]03/12/23[/DATE]
+
+Tab [DRUG_NAME]pcm[/DRUG_NAME] [DOSE]500mg[/DOSE] x 3/7
+
+Tab [DRUG_NAME]amoxicillin[/DRUG_NAME] [DOSE]500mg[/DOSE] 12hrly x 5/7
+
+Doctors Signature:
+Doctors No: 148370.

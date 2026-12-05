@@ -1,0 +1,14 @@
+Name: Mrs Alunbasa Grace                    Age: Adult
+Date: [DATE]03/2/26[/DATE]
+
+Full Blood Count Result:
+
+PCV: 30%
+
+WBC: 5500/uL
+
+Platelets: 170,000/uL
+
+Neutrophils: 48%
+
+Lymphocytes: 20%

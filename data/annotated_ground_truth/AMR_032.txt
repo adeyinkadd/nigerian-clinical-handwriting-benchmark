@@ -1,0 +1,22 @@
+LAB REQUEST FORM
+
+Hospital: IUTH Medical Centre
+Date: [DATE]15/03/2026[/DATE]
+
+Patient Info
+•    Name: Aisha Mohammed
+•    Age: 22 years
+•    Sex: Female
+•    Hospital No: 2026/HG/001
+
+Investigations Requested
+
+Parasitology
+•    Malaria Parasite Test (Thick & Thin Film)
+
+Haematology
+•  Full Blood Count (FBC)
+
+Clinical Details
+
+3-day history of fever with chills and rigors, headache, and vomiting.

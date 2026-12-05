@@ -1,0 +1,12 @@
+LAB REQUEST FORM
+
+ Name: Miss Emma Eve         Age/Gender: 25 years/ F    Hospital ID: 5430546HG
+  DOB: [DATE]9/2/2001[/DATE]               Mobile No: 08086084401   Payor: Health NG
+
+-Full blood count (FBC)
+-Electrolytes/Urea/Creatinine (E/U/Cr)
+-Liver Function Test (LFT)
+-Viral screening (HIV, HepB & C, VDRL)
+-CRP
+-Urinalysis
+-Random blood sugar (RBS)

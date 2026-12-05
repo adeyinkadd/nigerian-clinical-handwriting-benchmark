@@ -1,0 +1,19 @@
+NURSING OBSERVATION CHART
+
+Patient name: F.O
+
+Age/Sex: 19/M
+
+Hospital number: 2026/SC/015
+
+Ward: Male medical ward
+
+Diagnosis: Vaso-occlusive crisis [SCD]
+
+Date            Time         Temp[°C]    Pulse[bpm]   Resp
+                                                      rate[cpm]
+[DATE]12/03/2026[/DATE]      [DATE]08:00        [/DATE]38.5        102          24
+[DATE]12/03/2026[/DATE]      [DATE]12:00        [/DATE]38.2        100          23
+[DATE]12/03/2026[/DATE]      [DATE]16:00        [/DATE]37.8        96           22
+[DATE]12/03/2026[/DATE]      [DATE]20:00        [/DATE]37.5        90           20
+[DATE]13/03/2026[/DATE]      [DATE]08:00        [/DATE]37.2        84           18
