@@ -1,0 +1,25 @@
+PRESCRIPTION NOTE
+Patient Name: F. O
+
+Age/Sex: 19/M
+
+Hospital number: 2026/SC/015
+
+Date: [DATE]12/03/2026[/DATE]
+
+Diagnosis: Vaso-occlusive crisis secondary to Sickle cell disease
+
+MEDICATIONS
+   1. Tab [DRUG_NAME]Paracetamol[/DRUG_NAME] [DOSE]500mg[/DOSE]
+1 tablet every 8 hours x 3/7
+
+   2. Tab [DRUG_NAME]Ibuprofen[/DRUG_NAME] [DOSE]400mg[/DOSE]
+1 tablet every 12 hours × 3/7
+
+   3. Tab [DRUG_NAME]Folic acid[/DRUG_NAME] [DOSE]5mg[/DOSE]
+1 tablet daily x 30 days
+
+    4. IV [DRUG_NAME]Normal Saline[/DRUG_NAME] 0.9%
+1 litre over 8 hours
+
+   5. IM [DRUG_NAME]Diclofenac[/DRUG_NAME] [DOSE]75mg[/DOSE]

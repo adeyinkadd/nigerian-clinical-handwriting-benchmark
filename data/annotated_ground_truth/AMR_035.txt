@@ -1,0 +1,27 @@
+.Name: Miss Grace Etim
+Age: Adult                    Date: [DATE]02/02/24[/DATE]
+                              Hospital Id: 541000
+
+Urine MCS result
+
+Macroscopy:
+Colour — straw colored
+Odour — normal
+Slightly cloudy
+
+Microscopy:
+Pus cells: 10-15/HPF ↑
+RBC: 2-3/HPF
+Bacteria: +
+Casts: Nil
+
+Culture:
+organism isolated: Escherichia coli
+Colony count: >10⁵ CFU/mL
+
+Sensitivity:
+[DRUG_NAME]Amoxicillin[/DRUG_NAME] Resistant
+[DRUG_NAME]Ciprofloxacin[/DRUG_NAME] Sensitive
+[DRUG_NAME]Nitrofurantoin[/DRUG_NAME] Sensitive
+[DRUG_NAME]Ceftriaxone[/DRUG_NAME] Sensitive
+[DRUG_NAME]Gentamicin[/DRUG_NAME] Sensitive

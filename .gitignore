@@ -12,3 +12,7 @@ data/full_corpus/
 # Temp results
 results/raw/*.tmp
 *.log
+
+# Keys and credentials, never commit
+*.pem
+*.key

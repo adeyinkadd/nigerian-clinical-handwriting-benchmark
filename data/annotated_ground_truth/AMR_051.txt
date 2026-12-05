@@ -1,0 +1,33 @@
+NURSING OBSERVATION CHART (3)
+Patient Name: Mr. Momodu Ransco
+Age/Sex: 50 years / Male
+Hospital Number: 2026/0610
+Diagnosis: Type 2 Diabetes Mellitus (Poorly Controlled)
+Date of Admission: [DATE]21/03/2026[/DATE]
+
+    Date            Time          Temp (°C)       Pulse (bpm)   Resp Rate (cpm)   BP (mmHg)   SpO2 (%)
+
+  [DATE]23/03/2026[/DATE]       [DATE]6:00am[/DATE]            36.9             90              20           140/90       96
+
+  [DATE]23/03/2026[/DATE]       [DATE]10:00am[/DATE]           37.0             88              20           135/85       97
+
+  [DATE]23/03/2026[/DATE]       [DATE]2:00pm[/DATE]            36.8             86              18           130/80       97
+
+  [DATE]23/03/2026[/DATE]       [DATE]6:00pm[/DATE]            36.7             84              18           130/80       98
+
+NURSING OBSERVATION CHART (4)
+Patient Name: Mr. Mani Aliu
+Age/Sex: 65 years / Male
+Hospital Number: 2026/0675
+Diagnosis: Chronic Obstructive Pulmonary Disease
+Date of Admission: [DATE]22/03/2026[/DATE]
+
+    Date            Time          Temp (°C)       Pulse (bpm)   Resp Rate (cpm)   BP (mmHg)   SpO2 (%)
+
+  [DATE]25/04/2026[/DATE]       [DATE]6:00am[/DATE]            37.2            110              28           150/90       88
+
+  [DATE]25/04/2026[/DATE]       [DATE]10:00am[/DATE]           37.0            104              26           145/85       90
+
+  [DATE]25/04/2026[/DATE]       [DATE]2:00pm[/DATE]            36.9            100              24           140/80       92
+
+  [DATE]25/04/2026[/DATE]       [DATE]6:00pm[/DATE]            36.8             96              22           135/80       93

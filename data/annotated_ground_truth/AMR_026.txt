@@ -1,0 +1,23 @@
+Case Scenario 4 - Hyperthyroidism
+A 32-year-old woman presents with progressive weight loss despite increased appetite for 5 months. She also complains of excessive sweating, palpitations, heat intolerance, nervousness, and tremors.
+
+On examination
+Pulse [VITALS_VALUE]118 bpm[/VITALS_VALUE]
+Blood pressure 140/60 mmHg
+Fine tremors of the hands
+Warm moist palms
+Mild exophthalmos
+
+Investigations
+TSH suppressed
+Free T4 elevated
+Thyroid ultrasound - diffuse enlargement of thyroid gland
+
+Diagnosis
+Hyperthyroidism likely secondary to Graves disease
+
+Management
+Antithyroid medications such as [DRUG_NAME]Carbimazole[/DRUG_NAME]
+Beta blockers such as [DRUG_NAME]Propranolol[/DRUG_NAME] for symptom control
+Thyroid function monitoring
+Possible radioactive iodine therapy or surgery if indicated

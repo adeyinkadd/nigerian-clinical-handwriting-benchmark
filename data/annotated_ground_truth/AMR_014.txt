@@ -1,0 +1,25 @@
+Prescription Note
+
+Date: [DATE]10/03/2026[/DATE]
+
+Patient: Miss J.I, 12 years, female
+
+Patient ID: 2026/PD/1266
+
+Ordering Physician
+
+Dr Naya Iyare
+
+Clinical Notes / Diagnosis
+
+Oliguria 2/52, vomiting 2/52, generalized edema 1/52, fever 1/52, abdominal pain 2/7
+
+Suspected AKI with nephrotic syndrome overlap?
+
+Rx
+
+[DRUG_NAME]Furosemide[/DRUG_NAME] [DOSE]2 mg[/DOSE]/kg/dose IV
+
+Oral [DRUG_NAME]nifedipine[/DRUG_NAME] [DOSE]0.3 mg[/DOSE]/kg/day in divided doses × 2 days
+
+Tab [DRUG_NAME]Paracetamol[/DRUG_NAME] [DOSE]10 mg[/DOSE]/kg/dose 6 hourly × 3 days

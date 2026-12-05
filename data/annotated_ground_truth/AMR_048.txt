@@ -1,0 +1,16 @@
+35-004-Syn
+Pediatric Outpatient Clinic
+
+Name: G.C.
+
+Age: 5 years
+
+Sex: Female
+
+Diagnosis: Acute Viral Tonsillitis
+
+Prescription:
+
+   ●   [DRUG_NAME]Vitamin C[/DRUG_NAME] syrup – 5 mL three times daily for 5 days
+   ●   [DRUG_NAME]Paracetamol[/DRUG_NAME] syrup – 5 mL three times daily for 3 days
+   ●   Piriton (chlorpheniramine) syrup - 4mg nocte for 4 days

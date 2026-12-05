@@ -1,0 +1,13 @@
+8-003-truth/2days/Female/NNU(Neonatal unit)
+
+PRESCRIPTION:
+
+IV ceftazidime 92mg 12hrly x1/52(1 week)
+
+IV amikacin 14mg 12hrly x1/52
+
+IV [DRUG_NAME]dexamethasone[/DRUG_NAME] [DOSE]0.9mg[/DOSE] stat then 0.5mg dly x3/7 (3 days)
+
+IV caffeine citrate 37mg stat then 18.5mg dly x10/7 (10days)
+
+[DRUG_NAME]IV Fluids[/DRUG_NAME](intravenous fluid) 10% Dextrose water at 90mls/kg= 168mls in 24hours= 41mls of IVFluid 10%D/Water + 1ml of NaHCO3 3hrly at 7dpm(drops per minute)

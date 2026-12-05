@@ -1,0 +1,35 @@
+Vital Signs
+• Temperature: 39.0°C
+• Pulse: [VITALS_VALUE]104 bpm[/VITALS_VALUE] (regular, good volume)
+• Respiratory Rate: 22 cpm
+• Blood Pressure: 110/70 mmHg
+• SpO₂: 97% on room air
+
+Systemic Examination
+ Cardiovascular System (CVS):
+• Heart sounds S1 & S2 present, no murmurs
+ Respiratory System (RS):
+° Chest clear, good air entry bilaterally
+ Abdomen:
+• Soft, non-tender
+• No organomegaly
+ Central Nervous System (CNS):
+° Conscious, alert, oriented
+• No focal neurological deficit
+
+Provisional Diagnosis
+• Uncomplicated Malaria
+
+Differential Diagnosis
+• Typhoid fever
+• Viral febrile illness
+
+Plan
+• Malaria parasite test (urgent)
+• Full Blood Count
+• Start [DRUG_NAME]Artemether[/DRUG_NAME]-[DRUG_NAME]Lumefantrine[/DRUG_NAME]
+• [DRUG_NAME]Paracetamol[/DRUG_NAME] for fever
+• Antiemetic ([DRUG_NAME]Metoclopramide[/DRUG_NAME])
+• Oral rehydration
+• Advise on mosquito control
+• Review in 48 hours

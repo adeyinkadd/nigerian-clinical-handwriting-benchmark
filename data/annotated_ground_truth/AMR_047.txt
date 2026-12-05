@@ -1,0 +1,18 @@
+35-003-Syn
+Clinic:Paediatric Cardiology
+
+Age: 6 months
+
+Sex: Female
+
+Diagnosis: Ventricular Septal Defect (VSD)
+
+Prescription:
+
+   ●   Sildenafil – 1.6 mg orally twice daily for 2 weeks
+
+   ●   [DRUG_NAME]Furosemide[/DRUG_NAME] – 3.25 mg orally twice daily for 2 weeks
+
+   ●   Spironolactone – 3.125 mg orally once daily for 2 weeks
+
+        (Please kindly compound all 3 medications into 1)

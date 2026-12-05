@@ -1,0 +1,16 @@
+Pharmacy Prescription Note
+
+Patient Name: Blessing Ehiakhamen
+Age: 22 years
+Sex: Female
+Hospital No: MED/003/26
+Date: [DATE]23/03/2026[/DATE]
+
+Diagnosis: Malaria
+
+1. [DRUG_NAME]Artemether[/DRUG_NAME]/[DRUG_NAME]Lumefantrine[/DRUG_NAME] — 4 tabs stat, 4 tabs after 8 hrs, then 4 tabs BD for 2 days
+2. [DRUG_NAME]Paracetamol[/DRUG_NAME] [DOSE]500 mg[/DOSE] — 1 tab every 8 hrs for 3 days
+3. [DRUG_NAME]ORS[/DRUG_NAME] — as needed
+
+Prescriber: Dr. A. Johnson
+Signature:

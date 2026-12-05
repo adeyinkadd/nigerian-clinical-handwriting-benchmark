@@ -1,0 +1,61 @@
+35-001-Syn
+G.C is a 5 year old female who resides with her parents in Ijebu-Ode. Parents are Christians of the Pentecostal denomination and are Igbo by tribe. Informant is mother and she is reliable.
+
+Presenting complaints
+Fever - 5/7
+Cough
+Catarrh } x 3/7
+
+Fever was gradual in onset, said to be low grade, continuous, no diurnal variation, relieved by administration of syrup [DRUG_NAME]Paracetamol[/DRUG_NAME] and cold water baths. No history of loss of consciousness or seizures. No history of vomiting or passage of loose watery stool. Cough was said to be insidious in onset, non-barky, dry, non-paroxysmal, no post-tussive vomiting. There was no associated difficulty in breathing or fast-breathing. No history of contact with adult with chronic cough. No history of weight loss, otopy or allergies. Not a known asthmatic. No history of orthopnea or PND Catarrh was described as an initially watery colourless nasal discharge until about 24 hours ago when it became whitish and thick
+
+Since onset of symptoms, child has received syrup [DRUG_NAME]Paracetamol[/DRUG_NAME] and 'cough syrup' (name of which could NOT be recalled by the mother). However with persistence of symptoms, child was brought to this facility for expert management
+
+O/E: A toddler in no obvious respiratory or painful distress, coughing intermittently, febrile (38.6°C), not pale
+
+Anicteric, acyanosed, NOT dehydrated with no pedal
+edema
+
+RESP:
+RR is 26cpm
+SpO2 is [VITALS_VALUE]98%[/VITALS_VALUE] in room air
+Vesicular breath sounds
+
+CVS:
+Pulse - full volume, regular
+Pulse rate is 85bpm
+Normal 1st & 2nd heart sounds
+No murmur
+
+Abd:
+Full, moves with respiration
+Non-tender, soft
+No palpable organomegaly
+Bowel sounds are normoactive
+
+ENT:
+Tonsils appear enlarged (Grade 2) and inflamed
+Whitish exudates seen on the surface of both tonsils
+Bilateral submandibular lymphadenopathy
+Ears & nose appear normal
+
+Δ: ? Acute viral tonsillitis with bacterial superinfection
+
+Plan
+1. Do FBC
+2. Review with result of investigation
+
+update
+FBC revealed leukocytosis of 14 x 10^9/L with neutrophilia of 73%
+Other parameters were essentially normal
+
+Δ: Acute bacterial tonsillitis
+
+Plan
+1. Syr [DRUG_NAME]Amoxiclav[/DRUG_NAME] [DOSE]50mg[/DOSE]/kg in 3 divided doses x 5/7
+Child's weight = 18kg
+∴ 50 x 18 = 900mg ÷ 3
+⇒ 300mg
+Syr [DRUG_NAME]Amoxiclav[/DRUG_NAME] [DOSE]300mg[/DOSE] (7.5mL) tids x 5/7
+2. Syr vit C 5mL tds x 5/7
+3. Syr [DRUG_NAME]PCM[/DRUG_NAME] [DOSE]7.5mL[/DOSE] tds x 3/7
+4. Encourage liberal fluid intake

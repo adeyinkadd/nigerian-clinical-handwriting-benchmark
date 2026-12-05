@@ -1,0 +1,32 @@
+✅                                  ✅                                         ✅
+LAB REQUEST FORM
+Patient name: E.R
+Age: AD
+Department: Internal Medicine
+Hospital Number: 20067
+Gender: M
+Date: [DATE]17/07/24[/DATE]
+
+ Sample             Blood           Urine   Stool         CSF        Others:
+ type
+
+Select the test(s) required below
+
+    Haematology                             Parasitology/Fluid analysis
+    Hemoglobin             g/dl(12-17)         Malaria B/T
+    WBC count                 /mm^3
+ (4-11000)
+    Differential count                      Stool microscopy
+ Neuto              (40-75%)
+ Lymp               (20-40%)                Urine microscopy
+ Mono                 (2-20%)
+ Esino                (1-6%)                Fluid analysis
+ Baso                 (0-1%)                Appearance:
+                                            Glucose:
+ Blood cell morphology                      WBC Count:
+                                            Gram stain:
+                                            Colour:
+                                            Protein:
+Requested by: Dr Oloro Rafi
+
+Comments/Notes:

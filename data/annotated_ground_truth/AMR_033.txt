@@ -1,0 +1,11 @@
+Name: Abosede Muyibat
+Age: 25 years / Female                    Hospital id: 237161
+Date: [DATE]04/04/23[/DATE]
+
+Tab
+[DRUG_NAME]Nitrofurantoin[/DRUG_NAME] [DOSE]100mg[/DOSE] bd x 5/7
+
+Tab [DRUG_NAME]PCM[/DRUG_NAME] [DOSE]500mg[/DOSE] 8hrly x 3/7
+
+Doctors name: Dr Praise Ogundele
+Doctors number: 143708.

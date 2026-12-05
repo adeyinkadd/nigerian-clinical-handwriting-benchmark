@@ -1,0 +1,24 @@
+Case Scenario 3 - Pulmonary Tuberculosis
+A 35-year-old man presents to the medical outpatient clinic with cough lasting for 6 weeks. The cough was initially dry but later became productive with occasional blood-stained sputum. He also complains of low-grade fever, night sweats, weight loss, easy fatigability, and loss of appetite.
+
+On examination
+Chronically ill-looking man
+Temperature 38°C
+Weight loss evident
+Mild pallor
+Respiratory rate 24 cycles/min
+Chest Xray
+ESR - elevated
+
+Diagnosis
+Pulmonary tuberculosis
+
+Investigations
+GeneXpert confirmed tuberculosis infection.
+Chest radiograph showed upper lobe cavitary lesions. ESR was elevated.
+
+Management
+Rifampicin
+Isoniazid
+Ethambutol
+Contact tracing

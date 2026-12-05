@@ -1,0 +1,16 @@
+PRESCRIPTION NOTE
+
+Name: A. F                                      Diagnosis: Anaemic Heart Failure
+
+Hosp. No.: 735xxx
+
+Weight: [VITALS_VALUE]21kg[/VITALS_VALUE]
+
+   -   IV [DRUG_NAME]Ceftriaxone[/DRUG_NAME]-[DRUG_NAME]Sulbactam[/DRUG_NAME] [DOSE]1500mg[/DOSE] 12hrly
+   -   Tabs [DRUG_NAME]Hydrochlorothiazide[/DRUG_NAME] [DOSE]25mg[/DOSE] daily
+   -   Tabs [DRUG_NAME]Torsemide[/DRUG_NAME] [DOSE]40mg[/DOSE] bd
+   -   Tabs [DRUG_NAME]Lisinopril[/DRUG_NAME] [DOSE]5mg[/DOSE] daily
+   -   Tabs [DRUG_NAME]Amlodipine[/DRUG_NAME] [DOSE]5mg[/DOSE] daily
+   -   Tabs Cal-D3 1 daily
+   -   Tabs [DRUG_NAME]Folic acid[/DRUG_NAME] [DOSE]5mg[/DOSE] daily
+   -   Tabs [DRUG_NAME]Fesolate[/DRUG_NAME] [DOSE]200mg[/DOSE] daily

@@ -1,0 +1,99 @@
+Patient Visit Note
+
+Date: [DATE]10/03/2026[/DATE]
+
+Patient: Miss. J.I., 12 years, Female
+
+Accompanied by: Mother
+
+Presenting Complaints: Patient and mother report
+
+Vomiting and decreased urinary output — 2/52
+
+Generalized body swelling and fever — 1/52
+
+Lower abdominal pain — 2/7
+
+History of Presenting Complaint:
+
+Patient reports vomiting started 2 weeks ago, it was non-bloody, non-bilious and contained recently ingested food.
+
+Decreased urination began 2 weeks also, straw coloured, average volume — is unascertained.
+
+Body swelling followed 1 week after decreased urination, initially in ankle before becoming generalized, worse in early hours of the day.
+
+Fever began simultaneously with body swelling, gradual onset, low grade, no associated chills and rigor.
+
+Abdominal pain began 5 days following fever onset, initially localized to the lower abdominal region but has progressed to involve the left and right flank.
+
+Past Medical and Surgical History:
+
+Not a known DM/HTN patient. Not an epileptic, SCA, or asthmatic patient.
+
+No history of surgery or previous blood transfusions.
+
+Immunization History:
+
+Not adequately immunized for age according to the NPI schedule.
+
+Received a few vaccines which mother could not recall.
+
+Developmental History:
+
+Milestone achieved on time. Good school performance (JSS 2, no concerns). Menarche not yet started. No behavioural issues.
+
+On Examination
+
+General: Acutely ill looking, conscious and alert, not in distress, pale, facial puffiness, febrile with temp of [VITALS_VALUE]38.2°C[/VITALS_VALUE], bilateral pitting oedema up to distal 3rd of the leg, dehydrated, anicteric.
+
+Abd: Flat and moves with respiration, tenderness on both flank regions and lower abdominal region. Liver is soft and non-tender, spleen not palpably enlarged, normoactive bowel sound.
+
+Respiratory: Not dyspnoeic, no chest wall deformity, symmetrical chest movement, with trachea central. No added sound. Breath sounds vesicular. RR [VITALS_VALUE]20 cpm[/VITALS_VALUE].
+
+CVS: Pulse rate [VITALS_VALUE]85 bpm[/VITALS_VALUE], full volume, regular, BP [VITALS_VALUE]150/100 mmHg[/VITALS_VALUE]. S1 S2 heart sound. Apex beat not displaced.
+
+CNS: GCS 15/15 (Conscious and alert).
+
+Diagnosis: Acute kidney injury
+
+Differentials:
+
+Nephrotic syndrome
+
+Acute glomerulonephritis
+
+Chronic kidney disease?
+
+Plan
+
+Admit patient, and
+
+Urgent urinalysis + MCS, FBC, EUCr, serum albumin and total protein, blood culture and peripheral blood film, abdominal USS, chest X-ray
+
+Tx Plan
+
+Admit for monitoring and supportive care (also place a bladder catheter)
+
+Fluid and salt restriction
+
+Determine volume status and if no hypovolaemia or cardiac failure, give fluid challenge: 20 mls/kg [DRUG_NAME]normal saline[/DRUG_NAME] over 30 mins.
+
+Medications
+
+Diuretics: [DRUG_NAME]furosemide[/DRUG_NAME] 2-4mg/kg/dose IV
+
+oral [DRUG_NAME]nifedipine[/DRUG_NAME] [DOSE]0.3mg[/DOSE]/kg/day
+
+Monitor
+
+fluid input and output
+
+daily weight
+
+Pulse and Resp rate 4hrly
+
+Blood Pressure 4hrly
+
+Urinalysis daily.
+
+E/U/Cr daily.

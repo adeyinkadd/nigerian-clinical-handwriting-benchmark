@@ -1,0 +1,15 @@
+PRESCRIPTION NOTE
+Patient’s name: J.D
+Age: AD
+Sex: F
+Hospital No: 70079
+
+Prescription
+Rx
+[DRUG_NAME]Cefuroxime[/DRUG_NAME] [DOSE]500mg[/DOSE] bd x 5/7
+Strepsils throat lozenges Tqds x 5/7
+[DRUG_NAME]Vitamin C[/DRUG_NAME] [DOSE]1000mg[/DOSE] (Calgorit) x 20/7
+
+Doctor’s name: Dr Joan Riz
+Signature: -
+Date: [DATE]23/02/25[/DATE]

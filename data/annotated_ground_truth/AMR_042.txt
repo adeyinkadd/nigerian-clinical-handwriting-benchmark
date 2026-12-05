@@ -1,0 +1,19 @@
+NURSING OBSERVATION CHART
+
+Name: Miss Emma Eve        Age/Gender: 25 years/ F              Hospital ID: 5430546HG
+ DOB: [DATE]9/2/2001[/DATE]              Mobile No: 08086084401             Payor: Health NG
+
+Date         Time       Temp (0C)    Pulse (bpm)     Systolic BP   Diastolic BP   Resp. R
+                                                     (mmHg)        (mmHg)         (cpm)
+
+[DATE]21/03/2026[/DATE]   [DATE]22:00      [/DATE]36.5         72              143           91             20
+
+[DATE]21/03/2026[/DATE]   [DATE]18:00      [/DATE]36.2         82              147           98             22
+
+[DATE]21/03/2026[/DATE]   [DATE]14:30      [/DATE]35.8         78              145           89             22
+
+[DATE]21/03/2026[/DATE]   [DATE]10:00      [/DATE]36.4         82              139           82             24
+
+[DATE]21/03/2026[/DATE]   [DATE]06:00      [/DATE]35.2         73              142           91             20
+
+[DATE]20/03/2026[/DATE]   [DATE]22:30      [/DATE]36.1         70              147           90             20
