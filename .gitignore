@@ -1,0 +1,23 @@
+# Secrets — NEVER commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data — pulled from Hugging Face, not committed
+data/full_corpus/
+data/ground_truth/
+
+# Temp results
+results/raw/*.tmp
+*.log
+
+# Keys and credentials, never commit
+*.pem
+*.key
+
+# Environments and OS files
+.venv/
+.DS_Store

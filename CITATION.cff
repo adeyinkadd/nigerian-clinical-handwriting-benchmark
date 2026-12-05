@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "AMR: A Pilot Corpus and Zero-Shot Benchmark for Nigerian Handwritten Clinical Records"
+message: "If you use this benchmark, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Adeyinka"
+    given-names: "David"
+  - family-names: "Ogundele"
+    given-names: "Victor"
+  - name: "ML Collective"
+repository-code: "https://github.com/adeyinkadd/nigerian-clinical-handwriting-benchmark"
+license: MIT
+year: 2026
