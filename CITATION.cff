@@ -13,10 +13,6 @@ authors:
     given-names: "Jeremiah"
   - family-names: "Adegoju"
     given-names: "Praise"
-  - family-names: "Krah"
-    given-names: "Simeon"
-  - family-names: "Aje"
-    given-names: "Oluwakayode"
   - name: "MLC Africa: Medical Imaging Focus Group"
 repository-code: "https://github.com/adeyinkadd/nigerian-clinical-handwriting-benchmark"
 license: MIT
