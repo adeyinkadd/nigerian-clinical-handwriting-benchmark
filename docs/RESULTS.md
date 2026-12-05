@@ -66,17 +66,10 @@ The narrative dot is the median narrative CER on the 29 records that contain dru
 * Dates are scored on the written form. "29|12|23" for "29/12/23" is an error. Treating separators as equivalent lowers date error for GPT-5 from 0.214 to 0.166
   and for GPT-4o from 0.246 to 0.211 (not applied here).
 
-## Provenance and reproducibility
+## Data and record sets
 
-* **Final data.** The 24 July results files are the final version: `results_ALL_COMBINED.csv`, `results_per_record_ALL.csv` and `merged_final_document_level.csv`. The copy on the author's laptop and the copy on Google Drive are byte-identical. Earlier Drive versions (8 to 11 July, including `results_COMPLETE`, `results_v3` and `results_PROGRESS`) include Gemini and use pre-cleanup ground truth, and are superseded.
-* **Run counts.** The frontier models (GPT-5, GPT-4o, Claude Opus, Claude Sonnet) have three runs each. The open-source models (Qwen3-VL, OlmoOCR, PaddleOCR-VL) have one run each (61 records). The frontier models were called through hosted provider APIs, where the same input can return different output between calls (server-side nondeterminism: sampling, batching and load, silent model updates). The open-source models were not served by a provider, so no such variability was expected and they were run once. Any "three scoring runs, median-aggregated" statement applies to the frontier models only.
-* **Tables here are computed from the final CSVs** by `scripts/evaluation/rq3_rescore_and_figures.py` and the evaluation scripts, and match the cell outputs.
-* **Statistics reported outside this repo.** The Friedman test (chi-square 136.3, p = 6.0e-27), the RQ4 frontier vs open-source comparison and the RQ5 values come from a separate statistics session (28 July) run directly on `results_ALL_COMBINED.csv`. They were re-checked against the final CSVs:
-  * Friedman: reproduces.
-  * RQ4: frontier 0.164 vs open-source 0.385 (ratio 0.43, p = 1.3e-10), reproduces when each record's score is the mean across the models in the group.
-  * RQ5: GPT-5 0.104, Claude Opus 0.117, Claude Sonnet 0.153, reproduces.
-* **Slide 7 numbers reproduce, on a different record set.** The per-model medians on DLI 2026 slide 7 (GPT-5 0.127, Claude Opus 0.129, Claude Sonnet 0.153, GPT-4o 0.166, Qwen3-VL 0.171, OlmoOCR 0.249, PaddleOCR-VL 0.369) and their means come from the 28 July statistics session. That session collapsed runs to a per-record median, pivoted to one column per model and dropped every record missing any model (`dropna`). Claude Sonnet has no output for AMR_002, so the table is complete-case on 60 records. On those 60 records the final CSV gives exactly the slide values, the Friedman statistic (chi-square 136.3, p = 6.0e-27) and the RQ4 figures (frontier 0.164, open-source 0.385).
-* **Why the repo's RQ1 table differs.** The repo table uses every record each model has (61 records, 60 for Claude Sonnet), which gives GPT-5 0.104, Claude Opus 0.117, Qwen3-VL 0.164, OlmoOCR 0.238 and PaddleOCR-VL 0.366. Dropping one record moves the GPT-5 median from 0.104 to 0.127 because the values around the median are far apart, so medians on this corpus are sensitive to the record set. The RQ5 table in the same session also used all available records, which is why one session reports GPT-5 as both 0.127 and 0.104.
-* **What to quote.** State the record set with every median. The Friedman test and the slide 7 values are on the 60 complete-case records. The RQ1 table above is on all available records per model. Quoting a Friedman result next to the 61-record medians mixes the two samples.
-* **Scoring differences.** DLI slide 10 used a more lenient date/dose/vitals score (digits and separators only, units ignored). The tables here use strict exact match, so values are lower.
-* **RQ2.** The legibility ratings are not in the repo CSVs. The only candidate source is the Google Sheet "AMR Corpus - Independent Legibility Audit (Responses)", which has not been incorporated.
+* **Data.** Tables are computed from `results_ALL_COMBINED.csv` (24 July, final) and `merged_final_document_level.csv`.
+* **Runs.** GPT-5, GPT-4o, Claude Opus and Claude Sonnet have three runs each, collapsed to a per-record median. The frontier models were called through hosted provider APIs, where output can vary between calls. Qwen3-VL, OlmoOCR and PaddleOCR-VL were not provider-served and were run once.
+* **Record sets.** The RQ1 table uses every record each model has (61 records, 60 for Claude Sonnet, which has no output for AMR_002). The Friedman test and the frontier vs open-source comparison use the 60 records that all seven models share.
+* **Scoring.** Dates, doses and vitals values are scored by strict exact match.
+* **Not included.** The RQ2 legibility ratings.
