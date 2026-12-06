@@ -1,0 +1,4 @@
+family,pather_model,pather_cer,pather_wer,amr_cer,amr_wer
+GPT,GPT 5.4,0.43,0.56,0.127,0.394
+Claude Sonnet,Sonnet 4.6,0.37,0.56,0.153,0.353
+Claude Opus,Opus 4.6,0.54,0.72,0.129,0.437

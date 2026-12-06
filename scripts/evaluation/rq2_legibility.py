@@ -38,6 +38,7 @@ def main(root):
     root = Path(root)
     tables, figures = root / "results/tables", root / "results/figures"
     ratings = pd.read_csv(root / "data/legibility_audit/ratings.csv").set_index("record_id")
+    ratings = ratings.drop(index=["AMR_002", "AMR_059"], errors="ignore")
     a, b = ratings.rater_a.map(RANK), ratings.rater_b.map(RANK)
     kappa = cohen_kappa_score(a, b, weights="linear")
     exact = float((a == b).mean())

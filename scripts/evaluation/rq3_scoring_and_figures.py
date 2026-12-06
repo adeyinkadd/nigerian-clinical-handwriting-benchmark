@@ -8,7 +8,7 @@ Inputs  (results/tables/):
     rq3_span_alignment.csv           spans aligned by rq3_span_alignment.py
 Outputs (results/tables/, results/figures/):
     results_summary.csv, rq3_span_results.csv, rq3_test_results.csv,
-    group_comparison_cer.png, rq3_drug_vs_narrative.png
+    group_comparison_cer.png, rq3_drug_vs_narrative.png, rq3_critical_values.png
 
 Method
   1. RQ1 medians: median over the runs for each record, then median across records.
@@ -77,6 +77,7 @@ def main():
 
     comb = pd.read_csv(T / "scores_per_run.csv")
     outputs = pd.read_csv(T / "model_outputs.csv")
+    outputs = outputs[~outputs.record_id.isin({"AMR_002", "AMR_059"})]
     spans = pd.read_csv(T / "rq3_span_alignment.csv")
 
     # --- 1. RQ1 summary
@@ -140,6 +141,24 @@ def main():
               loc="upper right", bbox_to_anchor=(1, 0.98), frameon=False)
     for sp in ("top", "right"): ax.spines[sp].set_visible(False)
     fig.savefig(F / "rq3_drug_vs_narrative.png", dpi=400, bbox_inches="tight"); plt.close(fig)
+
+    # --- figure 3: exact-match accuracy on critical values
+    acc = (1 - s[s.category.isin(EXACT)].groupby(["model", "category"]).score.mean()).unstack().loc[MODELS]
+    acc["mean"] = acc[EXACT].mean(axis=1); acc = acc.sort_values("mean")
+    fig, ax = plt.subplots(figsize=(7.2, 3.9)); yy = np.arange(len(acc))
+    mk = {"DATE": ("o", "Dates", BLUE), "DOSE": ("s", "Doses", GREEN), "VITALS_VALUE": ("D", "Vitals values", "#d98a1f")}
+    for yi, m in zip(yy, acc.index):
+        ax.plot([acc.loc[m, EXACT].min(), acc.loc[m, EXACT].max()], [yi, yi], color="#d5d8de", lw=3, zorder=1, solid_capstyle="round")
+    for c in EXACT:
+        ax.scatter(acc[c].values, yy, marker=mk[c][0], s=70, color=mk[c][2], zorder=3, edgecolor="white", label=mk[c][1])
+    ax.set_yticks(yy); ax.set_yticklabels([NAME[m] for m in acc.index]); ax.set_xlim(0.2, 1.03)
+    ax.set_xlabel("Exact-match accuracy (higher = better)")
+    ax.set_title("Doses are read best by most models; dates and vitals values leave more errors", loc="left")
+    ax.legend(loc="upper center", frameon=False, ncol=3, bbox_to_anchor=(0.5, -0.2))
+    for sp in ("top", "right"): ax.spines[sp].set_visible(False)
+    fig.savefig(F / "rq3_critical_values.png", dpi=400, bbox_inches="tight"); plt.close(fig)
+    acc.drop(columns="mean").round(3).rename(columns={"DATE": "date_accuracy", "DOSE": "dose_accuracy", "VITALS_VALUE": "vitals_accuracy"}
+        ).to_csv(T / "rq3_critical_value_accuracy.csv")
     print("wrote tables and figures")
 
 

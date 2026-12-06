@@ -63,7 +63,7 @@ See `STRUCTURE.md` for the full annotated tree.
 | 1 | `01_run_frontier.ipynb` | Run the proprietary models |
 | 2 | `02_run_opensource.ipynb` | Run the open-source models |
 | 3 | `03_merge_and_stratify.ipynb` | Merge and score results |
-| 4 | `scripts/evaluation/rq3_scoring_and_figures.py`, `rq2_legibility.py`, `rq1_rq4_model_tests.py` | Results tables and figures |
+| 4 | `scripts/evaluation/rq3_scoring_and_figures.py`, `rq2_legibility.py`, `rq1_rq4_model_tests.py`, `rq5_precedent.py` | Results tables and figures |
 
 Every run uses the fixed settings in `config/` — the same prompt, the same normalisation, the same run count — so results are comparable across models and machines.
 
@@ -117,4 +117,14 @@ Created by David Adeyinka, with Victor Ogundele and the MLC Africa: Medical Imag
 
 ## Results
 
-Tables and charts are in `results/` and summarised in [docs/RESULTS.md](docs/RESULTS.md). Regenerate them with the three scripts in `scripts/evaluation/` named above.
+Seven models read 60 handwritten Nigerian clinical records, zero-shot. Full results, figures and methods are in [docs/RESULTS.md](docs/RESULTS.md); tables are in `results/tables/`.
+
+| Question | Finding | Status |
+| :-- | :-- | :-: |
+| RQ1. Which model reads best? | GPT-5 (median CER 0.127) and Claude Opus (0.129) lead and are statistically tied. | Answered |
+| RQ2. Does legibility predict error? | No clear relationship between rated legibility and error. | Inconclusive |
+| RQ3. Which content is hardest? | Doses and drug names are read best; dates and vitals values keep the most errors. | Answered |
+| RQ4. Frontier or open-source? | Frontier models have less than half the error of open-source models (median CER 0.164 against 0.385). | Answered |
+| RQ5. Comparison with the South African benchmark | AMR error rates are lower for all three shared model families. | Descriptive only |
+
+Regenerate the tables and figures with the four scripts in `scripts/evaluation/` named above.

@@ -26,6 +26,10 @@ GT_DIR = PROJECT_DIR / "data" / "annotated_ground_truth"
 TABLES = PROJECT_DIR / "results" / "tables"
 TABLES.mkdir(parents=True, exist_ok=True)
 
+# Records left out of scoring: AMR_059 has no valid typed transcript; AMR_002 has no Claude Sonnet
+# output for pages 2-3, so it is dropped to keep all seven models on the same records.
+EXCLUDED = {"AMR_002", "AMR_059"}
+
 TAG_RE = re.compile(r"\[/?(?:DATE|DRUG_NAME|DOSE|VITALS_VALUE)\]")
 
 # ============================================================
@@ -67,6 +71,7 @@ def cer_wer_minimal(ref, hyp):
 # LOAD — model outputs (record_id, model, run, output)
 # ============================================================
 doc_level = pd.read_csv(DOC_LEVEL_FILE)
+doc_level = doc_level[~doc_level["record_id"].isin(EXCLUDED)].copy()
 
 print("=== Row counts per model (document-level) ===")
 print(doc_level.groupby("model").size())

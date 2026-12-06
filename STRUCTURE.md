@@ -38,7 +38,8 @@ nigerian-clinical-handwriting-benchmark/
 │       ├── rq3_span_alignment.py          # align tagged spans to model output
 │       ├── rq3_scoring_and_figures.py     # span scoring, tests, summary table, figures
 │       ├── rq2_legibility.py              # legibility tiers vs CER
-│       └── rq1_rq4_model_tests.py         # Friedman test, frontier vs open-source
+│       ├── rq1_rq4_model_tests.py         # Friedman test, frontier vs open-source
+│       └── rq5_precedent.py               # comparison with Pather et al.
 │
 ├── data/
 │   ├── annotated_ground_truth/        # ground truth with DATE / DRUG_NAME / DOSE / VITALS_VALUE tags

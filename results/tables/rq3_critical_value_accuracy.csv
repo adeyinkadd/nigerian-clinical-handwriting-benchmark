@@ -1,0 +1,8 @@
+model,date_accuracy,dose_accuracy,vitals_accuracy
+paddleocr_vl,0.4,0.614,0.633
+qwen3_vl,0.641,0.886,0.6
+gpt4o,0.754,0.932,0.689
+olmocr,0.786,0.841,0.767
+claude_opus,0.683,0.985,0.944
+gpt5,0.786,1.0,0.867
+claude_sonnet,0.814,1.0,0.878

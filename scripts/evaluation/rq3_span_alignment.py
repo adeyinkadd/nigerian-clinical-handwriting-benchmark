@@ -136,6 +136,7 @@ def main():
     args = ap.parse_args()
 
     outputs_df = pd.read_csv(args.outputs_csv)
+    outputs_df = outputs_df[~outputs_df["record_id"].isin({"AMR_002", "AMR_059"})]
     span_df = build_span_level_results(args.annotated_dir, outputs_df)
     span_df.to_csv(args.result_csv, index=False)
     print(f"Wrote {len(span_df)} scored spans to {args.result_csv}")
