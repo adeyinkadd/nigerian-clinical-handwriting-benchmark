@@ -23,12 +23,12 @@ def _page_number(path) -> int:
 
 
 def download_corpus(local_dir: Optional[Path] = None, revision: Optional[str] = None) -> Path:
-    """Fetch the dataset snapshot at `revision`, by default config.DATASET_REVISION."""
+    """Fetch the dataset snapshot. Pass `revision` (a commit hash) to pin the exact corpus version."""
     path = snapshot_download(
         repo_id=config.DATASET_REPO,
         repo_type="dataset",
         local_dir=str(local_dir or config.CORPUS_DIR),
-        revision=revision or config.DATASET_REVISION,
+        revision=revision,
     )
     return Path(path)
 

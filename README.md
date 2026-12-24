@@ -77,7 +77,9 @@ Hugging Face dataset:
 
 - https://huggingface.co/datasets/Nigeria-Health-data-OCR-pipeline/African-Medical-Records
 
-To download the dataset files in Python (this benchmark uses version 1.0, commit `fa27d29`):
+The results in this repository use version 1.0 of the dataset (commit `fa27d29`). The record images and transcripts are the same in versions 1.0.1 and 1.1.
+
+To download the dataset files in Python:
 
 ```python
 # install if needed: pip install huggingface-hub
@@ -86,7 +88,7 @@ from huggingface_hub import snapshot_download
 # dataset repo id
 repo_id = "Nigeria-Health-data-OCR-pipeline/African-Medical-Records"
 # downloads files into ./data by default (or specify local_dir)
-path = snapshot_download(repo_id=repo_id, repo_type='dataset', revision='fa27d29dae4128ac45f035fd580928c84bec4e98', local_dir='data')
+path = snapshot_download(repo_id=repo_id, repo_type='dataset', local_dir='data')
 print("Downloaded dataset to:", path)
 ```
 
