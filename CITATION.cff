@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "AMR: A Pilot Corpus and Zero-Shot Benchmark for Nigerian Handwritten Clinical Records"
+title: "A Pilot Corpus and Zero-Shot Benchmark for Nigerian Handwritten Clinical Records"
 message: "If you use this benchmark, please cite it as below."
 type: dataset
 authors:

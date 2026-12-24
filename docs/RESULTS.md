@@ -8,7 +8,7 @@ Seven models read 60 handwritten Nigerian clinical records, zero-shot. Frontier 
 | RQ2. Does legibility predict error? | No clear relationship between rated legibility and error. | Inconclusive |
 | RQ3. Which content is hardest? | Doses and drug names are read best; dates and vitals values keep the most errors. | Answered |
 | RQ4. Frontier or open-source? | Frontier models have less than half the error of open-source models. | Answered |
-| RQ5. How does this compare with the South African benchmark? | AMR error rates are lower for all three shared model families. | Descriptive only |
+| RQ5. How does this compare with the South African benchmark? | Error rates here are lower for all three shared model families. | Descriptive only |
 
 Everything below is regenerated from the CSVs in `results/tables/` and `data/legibility_audit/` by the scripts in `scripts/evaluation/`. Scoring rules and record sets are at the end of the page.
 
@@ -99,13 +99,13 @@ Pooled span error rate (exact-match error for dates, doses and vitals; mean CER 
 * The median gap is about 2.3 times. The mean gap is larger because of PaddleOCR-VL's failures.
 * Qwen3-VL alone is competitive with GPT-4o (0.171 against 0.166).
 
-## RQ5. AMR error rates are lower than in the South African benchmark
+## RQ5. Error rates here are lower than in the South African benchmark
 
-![AMR compared with Pather et al.](../results/figures/rq5_precedent.png)
+![This benchmark compared with Pather et al.](../results/figures/rq5_precedent.png)
 
 The closest published benchmark is Pather et al. (2026): 17 models on 49 patient-held maternity case records from South African antenatal clinics. Models extract named fields from the printed form into a JSON template, and free-text fields are scored with CER and WER, reported as medians over forms.
 
-| Model family | Pather et al. model | Pather et al. CER | Pather et al. WER | AMR model | AMR CER | AMR WER |
+| Model family | Pather et al. model | Pather et al. CER | Pather et al. WER | Model in this study | CER | WER |
 | :-- | :-- | :-: | :-: | :-- | :-: | :-: |
 | GPT | GPT 5.4 | 0.43 | 0.56 | GPT-5 (`gpt-5.4`) | 0.127 | 0.394 |
 | Claude Sonnet | Sonnet 4.6 | 0.37 | 0.56 | Claude Sonnet (`claude-sonnet-5`) | 0.153 | 0.353 |
@@ -115,7 +115,7 @@ The closest published benchmark is Pather et al. (2026): 17 models on 49 patient
 * The tasks differ: structured field extraction from a printed form, against plain-text transcription of free-form prose.
 * The metric scope differs: free-text fields only, against whole records.
 * The Claude versions differ (Sonnet 4.6 and Opus 4.6 against `claude-sonnet-5` and `claude-opus-4-8`). GPT 5.4 is the same model in both.
-* Open-source models scored lowest in both studies, as in RQ4. The best free-text result in Pather et al. is Gemini 3.1 Pro (CER 0.31, WER 0.50); Gemini is not among the AMR models.
+* Open-source models scored lowest in both studies, as in RQ4. The best free-text result in Pather et al. is Gemini 3.1 Pro (CER 0.31, WER 0.50); Gemini is not among the models in this study.
 
 ## Methods and scoring
 

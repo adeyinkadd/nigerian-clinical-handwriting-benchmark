@@ -1,8 +1,8 @@
-# AMR: Nigerian Handwritten Clinical Records Benchmark
+# Nigerian Handwritten Clinical Records Benchmark
 
-An open benchmark for evaluating how accurately current AI vision-language models recognise **Nigerian handwritten clinical records** (ward round notes, vitals charts, discharge summaries). Built o[...]
+An open benchmark for evaluating how accurately current AI vision-language models recognise **Nigerian handwritten clinical records** (ward round notes, vitals charts, discharge summaries). Built on the African Medical Records dataset; results cover 60 records.
 
-This repository contains the evaluation code, configuration, and results that accompany the paper. Everything is designed so anyone can reproduce every number we report.
+This repository contains the evaluation code, configuration, and results that accompany the study. Everything is designed so anyone can reproduce every number we report.
 
 ---
 
@@ -71,7 +71,7 @@ Every run uses the fixed settings in `config/` — the same prompt, the same nor
 
 ## The corpus
 
-The AMR corpus is hosted on Hugging Face (CC-BY 4.0). Each record is a **real** handwritten clinical document by a Nigerian medical student, intern, or doctor, describing a **fictional** clinical scenario.
+The corpus is hosted on Hugging Face (CC-BY 4.0). Each record is **real** handwriting by a Nigerian medical student, intern, or doctor on a clinical document describing a **fictional** patient.
 
 Hugging Face dataset:
 
@@ -100,7 +100,7 @@ Code: MIT (see `LICENSE`). Corpus: CC-BY 4.0 (on Hugging Face).
 
 ## Citation
 
-If you use this benchmark, please cite the paper (see `CITATION.cff`).
+If you use this benchmark, please cite this repository (see `CITATION.cff`).
 
 ## Contributors
 
@@ -116,6 +116,6 @@ Seven models read 60 handwritten Nigerian clinical records, zero-shot. Full resu
 | RQ2. Does legibility predict error? | No clear relationship between rated legibility and error. | Inconclusive |
 | RQ3. Which content is hardest? | Doses and drug names are read best; dates and vitals values keep the most errors. | Answered |
 | RQ4. Frontier or open-source? | Frontier models have less than half the error of open-source models (median CER 0.164 against 0.385). | Answered |
-| RQ5. Comparison with the South African benchmark | AMR error rates are lower for all three shared model families. | Descriptive only |
+| RQ5. Comparison with the South African benchmark | Error rates here are lower for all three shared model families. | Descriptive only |
 
 Regenerate the tables and figures with the four scripts in `scripts/evaluation/` named above.
