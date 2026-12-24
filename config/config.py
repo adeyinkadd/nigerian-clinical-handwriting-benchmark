@@ -11,6 +11,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 # --- corpus -----------------------------------------------------------------
 DATASET_REPO = "Nigeria-Health-data-OCR-pipeline/African-Medical-Records"
+DATASET_REVISION = "fa27d29dae4128ac45f035fd580928c84bec4e98"  # version 1.0
 
 # Records whose handwriting spans several pages. Images are stored as
 # htr/AMR_XXX_HTR_p1.png, _p2.png, ...; truth is one document-level file.

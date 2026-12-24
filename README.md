@@ -77,18 +77,7 @@ Hugging Face dataset:
 
 - https://huggingface.co/datasets/Nigeria-Health-data-OCR-pipeline/African-Medical-Records
 
-To load the dataset in Python using the datasets library:
-
-```python
-# install if needed: pip install datasets
-from datasets import load_dataset
-
-# dataset id on Hugging Face
-ds = load_dataset("Nigeria-Health-data-OCR-pipeline/African-Medical-Records")
-print(ds)
-```
-
-Or using the huggingface_hub to snapshot-download the dataset files:
+To download the dataset files in Python (this benchmark uses version 1.0, commit `fa27d29`):
 
 ```python
 # install if needed: pip install huggingface-hub
@@ -97,7 +86,7 @@ from huggingface_hub import snapshot_download
 # dataset repo id
 repo_id = "Nigeria-Health-data-OCR-pipeline/African-Medical-Records"
 # downloads files into ./data by default (or specify local_dir)
-path = snapshot_download(repo_id=repo_id, repo_type='dataset', local_dir='data')
+path = snapshot_download(repo_id=repo_id, repo_type='dataset', revision='fa27d29dae4128ac45f035fd580928c84bec4e98', local_dir='data')
 print("Downloaded dataset to:", path)
 ```
 
