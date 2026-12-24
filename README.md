@@ -77,7 +77,7 @@ Hugging Face dataset:
 
 - https://huggingface.co/datasets/Nigeria-Health-data-OCR-pipeline/African-Medical-Records
 
-The results in this repository use version 1.0 of the dataset (commit `fa27d29`). The record images and transcripts are the same in versions 1.0.1 and 1.1.
+The results in this repository use version 1.0 of the dataset (commit `fa27d29`).
 
 To download the dataset files in Python:
 
