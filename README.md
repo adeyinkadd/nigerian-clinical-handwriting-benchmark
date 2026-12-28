@@ -77,7 +77,7 @@ Hugging Face dataset:
 
 - https://huggingface.co/datasets/Nigeria-Health-data-OCR-pipeline/African-Medical-Records
 
-The results in this repository use version 1.0 of the dataset (commit `fa27d29`).
+The results in this repository use version 1.0 of the dataset (commit `fa27d29`). The current release is version 1.2 ([DOI 10.57967/hf/12788](https://doi.org/10.57967/hf/12788)).
 
 To download the dataset files in Python:
 
@@ -91,6 +91,19 @@ repo_id = "Nigeria-Health-data-OCR-pipeline/African-Medical-Records"
 path = snapshot_download(repo_id=repo_id, repo_type='dataset', local_dir='data')
 print("Downloaded dataset to:", path)
 ```
+
+---
+
+## Who uses it
+
+As of December 2026, the dataset behind this benchmark has more than 6,800 downloads on Hugging Face. Public work that uses or cites it includes:
+
+- [John Snow Labs](https://github.com/JohnSnowLabs/visual-nlp-workshop/tree/master/jupyter/prescriptions/nigeria): includes five of its images in `visual-nlp-workshop`.
+- [unth-theatre](https://github.com/astrobsm/unth-theatre): compares OCR engines on it.
+- [chartlock-reader](https://github.com/DrAhmed7887/chartlock-reader): evaluates a handwriting reader on it.
+- [scribe](https://github.com/kod201/scribe): uses 20 pairs from it to test a clinical form reader.
+- [OCR-noise-exchangeability](https://github.com/Barath-1B/OCR-noise-exchangeability): uses it in a study of OCR noise.
+- [ClinOCR-Bench](https://arxiv.org/abs/2607.03650): cites it among public medical OCR datasets.
 
 ---
 
